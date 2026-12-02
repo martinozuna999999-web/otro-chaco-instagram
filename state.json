@@ -211,9 +211,11 @@
     "8ab71e0efbb84518b91515df71b2c71b": {
       "slug": "la-union-europea-garantizo-un-prestamo-de-usd-30-millones-para-ampliar-el-aserradero--8ab71e0e",
       "container": "18035810138911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:35:00.340155+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18120847286093144",
+      "published_at": "2026-12-02T16:35:06.549725+00:00"
     }
   }
 }
