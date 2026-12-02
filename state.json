@@ -256,9 +256,11 @@
     "2d839de25ad74911971b8c61a1d2a1cb": {
       "slug": "el-vestido-lencero-nunca-pasa-de-moda-de-maria-vazquez-a-zaira-nara-y-laurita-fernand-2d839de2",
       "container": "18035810810911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:38:02.386785+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18349049338284380",
+      "published_at": "2026-12-02T16:38:07.962973+00:00"
     }
   }
 }
