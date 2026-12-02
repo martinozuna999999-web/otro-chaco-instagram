@@ -184,9 +184,11 @@
     "2e2e78f0c4f249a183eb980076bf19d5": {
       "slug": "lla-convoca-a-un-congreso-partidario-con-una-escena-que-remite-a-las-patotas-de-la-di-2e2e78f0",
       "container": "18035806688911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:11:03.647706+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17963096586012036",
+      "published_at": "2026-12-02T16:11:08.032288+00:00"
     }
   }
 }
