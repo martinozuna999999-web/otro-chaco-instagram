@@ -364,9 +364,11 @@
     "c7a48d59f3084ce986b1e8a0793b2d7f": {
       "slug": "las-redes-deliran-con-el-extrano-calculo-de-milei-614-metros-con-10-centimetros-c7a48d59",
       "container": "18035812964911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:45:11.406420+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18122290121075786",
+      "published_at": "2026-12-02T16:45:16.771437+00:00"
     }
   }
 }
