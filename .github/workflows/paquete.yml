@@ -1,18 +1,21 @@
-name: Paquete de noticias para Instagram
+name: Carga inicial de Instagram
 on:
   workflow_dispatch:
     inputs:
       cantidad:
-        description: Cantidad máxima de noticias
+        description: Máximo de publicaciones reales
         type: choice
         options: ['10','25','50']
         default: '50'
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: otro-chaco-instagram
+  cancel-in-progress: false
 jobs:
-  paquete:
+  publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,47 +26,58 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq fonts-lato
           pip install -r requirements.txt
-      - name: Generar placas y textos
+          git config user.name 'otro-chaco-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Publicar lote inicial en Instagram
         env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_IG_ID: ${{ secrets.META_IG_ID }}
+          IG_ENABLED: ${{ vars.IG_ENABLED }}
+          IG_BRANCH: ${{ github.ref_name }}
           CANTIDAD: ${{ inputs.cantidad }}
         run: |
-          python - <<'PY'
-          import csv, json, os
-          from pathlib import Path
+          python -u - <<'PY'
+          import json, os, time
           import instagram as ig
-          out = Path('paquete')
-          out.mkdir(exist_ok=True)
-          arr = ig.articles()
+          if os.getenv('IG_ENABLED') != 'true':
+              raise RuntimeError('IG_ENABLED debe ser true')
+          ig.verify()
           state = json.loads(ig.STATE.read_text(encoding='utf-8'))
-          seen = set(state.get('posts', {}))
+          ig.recover(state)
+          arr = ig.articles()
+          seen = set(state['posts'])
           selected = []
           for a in sorted(arr, key=lambda a: ig.parse_date(a.get('publishedAt')), reverse=True):
               key = ig.ident(a)
               if key in seen: continue
               seen.add(key)
               selected.append(a)
-              if len(selected) >= int(os.environ['CANTIDAD']): break
-          if not selected:
-              raise RuntimeError('No hay noticias inéditas disponibles en el portal')
-          with (out/'indice.csv').open('w', encoding='utf-8-sig', newline='') as f:
-              writer = csv.writer(f)
-              writer.writerow(['numero','placa','titulo','url','fecha','id','formato'])
-              for n,a in enumerate(selected,1):
-                  photo,reason = ig.choose_photo(a)
-                  base = f'{n:02d}'
-                  img = out/(base+'.jpg')
-                  ig.render(a,img,photo)
-                  (out/(base+'.txt')).write_text(ig.caption(a,photo is None),encoding='utf-8')
-                  writer.writerow([n,img.name,ig.plain(a['title']),ig.article_url(a),a.get('publishedAt'),ig.ident(a),'sin foto' if photo is None else 'con foto'])
-                  print(f'{n:02d}: {ig.plain(a["title"])} ({reason})',flush=True)
-          report = f'Se generaron {len(selected)} placas de {os.environ["CANTIDAD"]} solicitadas. Solo noticias publicadas, vigentes y no registradas por el automatizador al iniciar. El paquete no publica ni modifica el estado. Si publicás manualmente, el automatizador no conocerá esas publicaciones y podría repetirlas.'
-          (out/'LEEME.txt').write_text(report,encoding='utf-8')
-          print(report)
-          with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f: f.write(report+'\n')
+          requested = int(os.environ['CANTIDAD'])
+          # Respeta el cupo informado por Meta; si no se puede comprobar, no publica el lote.
+          quota = ig.api('GET', os.environ['META_IG_ID']+'/content_publishing_limit', fields='quota_usage,config')
+          info = quota.get('data', [])
+          if not info:
+              raise RuntimeError('Meta no devolvió el cupo de publicación')
+          q = info[0]
+          total = q.get('config', {}).get('quota_total')
+          used = q.get('quota_usage')
+          if total is None or used is None:
+              raise RuntimeError('No se pudo comprobar el cupo de Meta')
+          available = max(0, int(total)-int(used))
+          selected = selected[:min(requested,available)]
+          print(f'Solicitadas: {requested}. Seleccionadas: {len(selected)}. Cupo disponible de Meta: {available}.')
+          count = 0
+          try:
+              for a in reversed(selected):
+                  ig.send(a,state)
+                  rec = state['posts'].get(ig.ident(a), {})
+                  if rec.get('status') != 'published':
+                      raise RuntimeError('Publicación no confirmada; lote detenido para evitar duplicados')
+                  count += 1
+                  print(f'Publicaciones confirmadas: {count}/{len(selected)}')
+                  if count < len(selected): time.sleep(20)
+          finally:
+              report = f'Publicadas y confirmadas en este lote: {count}/{requested}. Seleccionadas: {len(selected)}. Cuenta: @otrochacodiariodigital.'
+              print(report)
+              with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f: f.write(report+'\n')
           PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Otro-Chaco-paquete-Instagram
-          path: paquete/
-          if-no-files-found: error
-          retention-days: 7
