@@ -229,9 +229,11 @@
     "0cb2075d15d84874b388a9532eb336eb": {
       "slug": "siete-locales-argentinos-entre-los-50-mejores-restaurantes-de-latinoamerica-el-rankin-0cb2075d",
       "container": "18035810312911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:36:13.167791+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18178809316458749",
+      "published_at": "2026-12-02T16:36:19.173945+00:00"
     }
   }
 }
