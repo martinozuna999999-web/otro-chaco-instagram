@@ -355,9 +355,11 @@
     "e58daf5581fc401784dd4e1a0b14d2da": {
       "slug": "la-sorpresiva-invitacion-de-wanda-nara-a-yanina-latorre-es-una-epoca-tremenda-e58daf55",
       "container": "18035812910911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:44:35.646567+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17875157133643796",
+      "published_at": "2026-12-02T16:44:40.857648+00:00"
     }
   }
 }
