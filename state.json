@@ -40,9 +40,11 @@
     "c3b41be63f244b139da7a7a67c355a0d": {
       "slug": "vinculos-intergeneracionales-el-programa-que-redujo-la-soledad-no-deseada-y-se-convir-c3b41be6",
       "container": "18035803349911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:01:47.111840+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18016727180768560",
+      "published_at": "2026-12-02T16:01:51.924993+00:00"
     }
   }
 }
