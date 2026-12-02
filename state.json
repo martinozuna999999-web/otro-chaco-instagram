@@ -81,6 +81,13 @@
       "template": "photo",
       "media_id": "18136883552501399",
       "published_at": "2026-12-02T16:04:07.776369+00:00"
+    },
+    "becc9488d6184828a0dad884ea9394f4": {
+      "slug": "macri-en-formato-electoral-se-mostro-con-karina-milei-y-patricia-bullrich-becc9488",
+      "container": "18035804471911732",
+      "status": "pending",
+      "attempt_at": "2026-12-02T16:04:35.312671+00:00",
+      "template": "photo"
     }
   }
 }
