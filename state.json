@@ -166,9 +166,11 @@
     "398ff9b989894a17a948693391d160ec": {
       "slug": "no-voy-a-defaultear-la-inesperada-aclaracion-de-milei-ante-empresarios-398ff9b9",
       "container": "18035806166911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:09:53.199773+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18185407477445179",
+      "published_at": "2026-12-02T16:09:58.142541+00:00"
     }
   }
 }
