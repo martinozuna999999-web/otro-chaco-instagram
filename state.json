@@ -324,6 +324,13 @@
       "template": "photo",
       "media_id": "18081972563722598",
       "published_at": "2026-12-02T16:42:18.322402+00:00"
+    },
+    "7ad0fa515eff430398396925053cdbdd": {
+      "slug": "ludopatia-el-senado-bonaerense-vota-el-proyecto-de-la-campora-que-incomoda-a-kicillof-7ad0fa51",
+      "container": "18035812202911732",
+      "status": "pending",
+      "attempt_at": "2026-12-02T16:42:47.269182+00:00",
+      "template": "photo"
     }
   }
 }
