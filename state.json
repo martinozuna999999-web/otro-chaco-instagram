@@ -346,9 +346,11 @@
     "8f329ac03121479484268cf8b5e80dbb": {
       "slug": "el-riesgo-pais-vuelve-a-subir-y-el-dolar-llega-a-1645-8f329ac0",
       "container": "18035812649911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:43:58.639303+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18361034320170583",
+      "published_at": "2026-12-02T16:44:04.503718+00:00"
     }
   }
 }
