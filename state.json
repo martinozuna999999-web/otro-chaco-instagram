@@ -22,9 +22,11 @@
     "3787e62c807e432aa5eb9b2799d30dfd": {
       "slug": "reforma-electoral-liberales-o-republicanos-3787e62c",
       "container": "18035803067911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:00:36.608555+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18123713606081429",
+      "published_at": "2026-12-02T16:00:41.604861+00:00"
     }
   }
 }
