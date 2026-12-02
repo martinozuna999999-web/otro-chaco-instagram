@@ -67,9 +67,11 @@
     "6740c49700c443bc9460e6d4a570eb8e": {
       "slug": "marcela-kloosterboer-dio-detalles-de-su-nueva-serie-vertical-si-la-ves-toda-de-corrid-6740c497",
       "container": "18035803964911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:03:28.568633+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18083804795455114",
+      "published_at": "2026-12-02T16:03:32.836455+00:00"
     }
   }
 }
