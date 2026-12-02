@@ -175,9 +175,11 @@
     "f38fd1bc0877412aa01cec58ec5dc427": {
       "slug": "dolar-blue-dolar-hoy-a-cuanto-cotizan-el-miercoles-2-de-diciembre-de-2026-f38fd1bc",
       "container": "18035806421911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:10:29.232312+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18160263709525989",
+      "published_at": "2026-12-02T16:10:35.092795+00:00"
     }
   }
 }
