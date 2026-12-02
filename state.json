@@ -31,9 +31,11 @@
     "83b446b495004a678fc1a27c3ae2605d": {
       "slug": "justicia-e-ideologia-83b446b4",
       "container": "18035803115911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:01:10.628220+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18205915435341016",
+      "published_at": "2026-12-02T16:01:15.933015+00:00"
     }
   }
 }
