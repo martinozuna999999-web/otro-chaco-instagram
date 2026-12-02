@@ -292,9 +292,11 @@
     "3434147a2b0641c299ec8b8b07f799a0": {
       "slug": "pablo-giralt-quedo-eliminado-de-masterchef-celebrity-y-se-quebro-en-una-emotiva-despe-3434147a",
       "container": "18035811416911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:40:25.388770+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18446978248178370",
+      "published_at": "2026-12-02T16:40:30.094513+00:00"
     }
   }
 }
