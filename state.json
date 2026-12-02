@@ -76,9 +76,11 @@
     "ce585156eae44c94be4df3033a920d42": {
       "slug": "amplian-la-denuncia-contra-milei-caputo-y-bausili-por-el-oro-ce585156",
       "container": "18035804177911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:04:03.247829+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18136883552501399",
+      "published_at": "2026-12-02T16:04:07.776369+00:00"
     }
   }
 }
