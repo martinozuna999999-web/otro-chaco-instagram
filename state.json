@@ -310,9 +310,11 @@
     "45652579734c4ba5bba7fbce06d97cea": {
       "slug": "causa-adorni-la-procuraduria-de-investigaciones-administrativas-pidio-el-expediente-y-45652579",
       "container": "18035811989911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:41:37.531129+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17999448075114414",
+      "published_at": "2026-12-02T16:41:42.981364+00:00"
     }
   }
 }
