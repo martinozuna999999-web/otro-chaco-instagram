@@ -220,9 +220,11 @@
     "77d2702749424b9fb6059b11a90d971e": {
       "slug": "pobreza-la-uca-presenta-su-balance-anual-despues-de-poner-en-duda-la-caida-que-muestr-77d27027",
       "container": "18035810186911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:35:37.020015+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18135957142775529",
+      "published_at": "2026-12-02T16:35:43.304403+00:00"
     }
   }
 }
