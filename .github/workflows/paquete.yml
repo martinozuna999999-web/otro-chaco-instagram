@@ -1,0 +1,69 @@
+name: Paquete de noticias para Instagram
+on:
+  workflow_dispatch:
+    inputs:
+      cantidad:
+        description: Cantidad máxima de noticias
+        type: choice
+        options: ['10','25','50']
+        default: '50'
+permissions:
+  contents: read
+jobs:
+  paquete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-lato
+          pip install -r requirements.txt
+      - name: Generar placas y textos
+        env:
+          CANTIDAD: ${{ inputs.cantidad }}
+        run: |
+          python - <<'PY'
+          import csv, json, os
+          from pathlib import Path
+          import instagram as ig
+          out = Path('paquete')
+          out.mkdir(exist_ok=True)
+          arr = ig.articles()
+          state = json.loads(ig.STATE.read_text(encoding='utf-8'))
+          seen = set(state.get('posts', {}))
+          selected = []
+          for a in sorted(arr, key=lambda a: ig.parse_date(a.get('publishedAt')), reverse=True):
+              key = ig.ident(a)
+              if key in seen: continue
+              seen.add(key)
+              selected.append(a)
+              if len(selected) >= int(os.environ['CANTIDAD']): break
+          if not selected:
+              raise RuntimeError('No hay noticias inéditas disponibles en el portal')
+          with (out/'indice.csv').open('w', encoding='utf-8-sig', newline='') as f:
+              writer = csv.writer(f)
+              writer.writerow(['numero','placa','titulo','url','fecha','id','formato'])
+              for n,a in enumerate(selected,1):
+                  photo,reason = ig.choose_photo(a)
+                  base = f'{n:02d}'
+                  img = out/(base+'.jpg')
+                  ig.render(a,img,photo)
+                  (out/(base+'.txt')).write_text(ig.caption(a,photo is None),encoding='utf-8')
+                  writer.writerow([n,img.name,ig.plain(a['title']),ig.article_url(a),a.get('publishedAt'),ig.ident(a),'sin foto' if photo is None else 'con foto'])
+                  print(f'{n:02d}: {ig.plain(a["title"])} ({reason})',flush=True)
+          report = f'Se generaron {len(selected)} placas de {os.environ["CANTIDAD"]} solicitadas. Solo noticias publicadas, vigentes y no registradas por el automatizador al iniciar. El paquete no publica ni modifica el estado. Si publicás manualmente, el automatizador no conocerá esas publicaciones y podría repetirlas.'
+          (out/'LEEME.txt').write_text(report,encoding='utf-8')
+          print(report)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f: f.write(report+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Otro-Chaco-paquete-Instagram
+          path: paquete/
+          if-no-files-found: error
+          retention-days: 7
