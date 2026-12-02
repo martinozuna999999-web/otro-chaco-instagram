@@ -274,9 +274,11 @@
     "ef4294569a834ac5a47366f2faf4d6d2": {
       "slug": "el-ceo-de-nvidia-reconocio-el-desvio-de-chips-hacia-china-segun-un-legislador-de-esta-ef429456",
       "container": "18035811176911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:39:14.567642+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17909676393600727",
+      "published_at": "2026-12-02T16:39:21.126890+00:00"
     }
   }
 }
