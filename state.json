@@ -301,9 +301,11 @@
     "d3e5b9f4871947f38a99f6952a519d1c": {
       "slug": "dia-1087-diciembre-2001-todavia-no-termino-d3e5b9f4",
       "container": "18035811578911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:40:59.622002+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17965538292252909",
+      "published_at": "2026-12-02T16:41:05.210003+00:00"
     }
   }
 }
