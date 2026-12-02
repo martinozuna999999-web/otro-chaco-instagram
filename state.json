@@ -121,9 +121,11 @@
     "e6166a61d307478da2917cfe6b6d70e7": {
       "slug": "murio-warren-buffett-uno-de-los-hombres-mas-ricos-del-mundo-e6166a61",
       "container": "18035805305911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:06:57.801082+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18202910815394162",
+      "published_at": "2026-12-02T16:07:03.483015+00:00"
     }
   }
 }
