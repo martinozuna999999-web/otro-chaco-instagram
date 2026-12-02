@@ -94,9 +94,11 @@
     "7f4c8f62f7014ad79fc53d69df97b26a": {
       "slug": "zdero-concreto-el-sueno-de-la-casa-propia-en-pampa-almiron-7f4c8f62",
       "container": "18035804525911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:05:11.726339+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18093305291705911",
+      "published_at": "2026-12-02T16:05:16.068050+00:00"
     }
   }
 }
