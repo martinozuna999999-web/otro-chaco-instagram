@@ -139,9 +139,11 @@
     "f57771bf684c4e8294786def71a0b180": {
       "slug": "recesion-tecnica-lo-que-dicen-los-numeros-y-lo-que-se-siente-en-la-mesa-f57771bf",
       "container": "18035805752911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:08:07.710573+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18109719824623388",
+      "published_at": "2026-12-02T16:08:14.820104+00:00"
     }
   }
 }
