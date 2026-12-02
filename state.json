@@ -157,9 +157,11 @@
     "6815db80f6604aa08000a6744eca670e": {
       "slug": "galperin-el-ceo-subsidiado-con-nueva-licencia-bancaria-6815db80",
       "container": "18035806082911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T16:09:18.882707+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18124319978055851",
+      "published_at": "2026-12-02T16:09:23.539615+00:00"
     }
   }
 }
