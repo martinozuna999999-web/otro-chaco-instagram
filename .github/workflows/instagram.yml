@@ -1,0 +1,45 @@
+name: Otro Chaco Instagram
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'verify: comprobar cuenta; preview: generar placa; publish: publicar'
+        type: choice
+        options: [verify, preview, publish]
+        default: verify
+  schedule:
+    - cron: '7,37 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: otro-chaco-instagram
+  cancel-in-progress: false
+jobs:
+  instagram:
+    if: github.event_name == 'workflow_dispatch' || vars.IG_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-lato
+          pip install -r requirements.txt
+          git config user.name 'otro-chaco-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Ejecutar automatizador
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_IG_ID: ${{ secrets.META_IG_ID }}
+          IG_ENABLED: ${{ vars.IG_ENABLED }}
+          IG_BRANCH: ${{ github.ref_name }}
+          MODE: ${{ inputs.mode || 'publish' }}
+        run: python instagram.py "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: inputs.mode == 'preview'
+        with:
+          name: placas-otro-chaco
+          path: preview/
