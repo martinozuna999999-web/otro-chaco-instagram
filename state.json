@@ -144,6 +144,13 @@
       "template": "photo",
       "media_id": "18109719824623388",
       "published_at": "2026-12-02T16:08:14.820104+00:00"
+    },
+    "f3045e4fa33c41eab32a8b6b15bd779e": {
+      "slug": "eduardo-duhalde-fulmino-a-milei-es-medio-mufa-f3045e4f",
+      "container": "18035805896911732",
+      "status": "pending",
+      "attempt_at": "2026-12-02T16:08:43.050109+00:00",
+      "template": "photo"
     }
   }
 }
