@@ -4,9 +4,11 @@
     "38d95354d03642b6a8d5bd458efed324": {
       "slug": "hasta-las-moscas-estaban-muertas-aparecieron-cuatro-condores-muertos-en-tafi-del-vall-38d95354",
       "container": "18035802935911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-02T15:59:27.624076+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17920433370467902",
+      "published_at": "2026-12-02T15:59:32.581576+00:00"
     }
   }
 }
