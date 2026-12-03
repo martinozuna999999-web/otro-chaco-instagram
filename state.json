@@ -490,9 +490,11 @@
     "977da30d3c3140dea9948af493632db9": {
       "slug": "triunfo-del-oficialismo-en-la-interna-del-pj-de-guaymallen-festejo-de-los-intendentes-977da30d",
       "container": "18035931428911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:49:32.474031+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18147005728714363",
+      "published_at": "2026-12-03T18:49:37.171931+00:00"
     }
   }
 }
