@@ -634,9 +634,11 @@
     "f9ba730357ba49c6857a7800c6306466": {
       "slug": "la-uca-publica-un-informe-que-deja-al-desnudo-la-crisis-f9ba7303",
       "container": "18035934671911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:58:39.990797+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18093906092701299",
+      "published_at": "2026-12-03T18:58:44.055306+00:00"
     }
   }
 }
