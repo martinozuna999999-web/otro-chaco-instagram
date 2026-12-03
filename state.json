@@ -544,9 +544,11 @@
     "c435faf9e9344b1b904e44a27c28c237": {
       "slug": "trabajadores-del-garrahan-convocaron-a-un-cabildo-abierto-en-solidaridad-con-los-prof-c435faf9",
       "container": "18035932259911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:52:58.515818+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18160945414477023",
+      "published_at": "2026-12-03T18:53:03.362572+00:00"
     }
   }
 }
