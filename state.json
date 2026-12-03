@@ -625,9 +625,11 @@
     "1a1c5e6d02034675a53f7a717c5dd918": {
       "slug": "un-documental-con-mensaje-directo-a-la-casa-rosada-1a1c5e6d",
       "container": "18035934446911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:58:06.815231+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17924285775464731",
+      "published_at": "2026-12-03T18:58:10.763934+00:00"
     }
   }
 }
