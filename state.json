@@ -373,9 +373,11 @@
     "7c83ca575731433ead2551b0de82c711": {
       "slug": "los-senadores-justicialistas-buscan-garantizar-la-estabilidad-laboral-de-los-trabajad-7c83ca57",
       "container": "18035926190911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T17:58:48.185855+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18150250003591170",
+      "published_at": "2026-12-03T17:58:53.123406+00:00"
     }
   }
 }
