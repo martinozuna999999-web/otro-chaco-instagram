@@ -391,9 +391,11 @@
     "20dfa14299134bb0a82093603c10e286": {
       "slug": "militancia-peronista-20dfa142",
       "container": "18035929979911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:43:07.172756+00:00",
-      "template": "institutional"
+      "template": "institutional",
+      "media_id": "18194225881418950",
+      "published_at": "2026-12-03T18:43:12.230907+00:00"
     }
   }
 }
