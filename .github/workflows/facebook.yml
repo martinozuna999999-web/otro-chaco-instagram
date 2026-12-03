@@ -1,0 +1,40 @@
+name: Otro Chaco Facebook
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'verify: comprobar página; preview: vista previa; test: publicar una noticia real; publish: activar ciclo'
+        type: choice
+        options: [verify, preview, test, publish]
+        default: verify
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: otro-chaco-instagram
+  cancel-in-progress: false
+jobs:
+  facebook:
+    if: github.event_name == 'workflow_dispatch' || vars.FB_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preparar entorno
+        run: |
+          pip install requests
+          python -m py_compile facebook.py
+          git config user.name 'otro-chaco-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Ejecutar publicador de Facebook
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_ENABLED: ${{ vars.FB_ENABLED }}
+          FB_BRANCH: ${{ github.ref_name }}
+          MODE: ${{ inputs.mode || 'publish' }}
+        run: python -u facebook.py "$MODE"
