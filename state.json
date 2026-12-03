@@ -670,9 +670,11 @@
     "d06ea2d4673d4336811c39cd9ef1913a": {
       "slug": "el-sistema-jubilatorio-perdio-546-670-aportantes-en-tres-anos-y-ya-hay-9-5-millones-d-d06ea2d4",
       "container": "18035935154911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T19:00:55.336015+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18135964186688467",
+      "published_at": "2026-12-03T19:00:59.289180+00:00"
     }
   }
 }
