@@ -616,9 +616,11 @@
     "ea93491569fc4c1ea37ea26b9c7168ff": {
       "slug": "el-gobierno-dictamino-la-reforma-politica-y-buscara-aprobar-la-suspension-de-las-paso-ea934915",
       "container": "18035934131911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:57:32.879805+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18019506683952619",
+      "published_at": "2026-12-03T18:57:37.513981+00:00"
     }
   }
 }
