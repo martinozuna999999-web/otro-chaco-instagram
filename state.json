@@ -733,9 +733,11 @@
     "15fdda04d8114f9784e4d853157f669b": {
       "slug": "causa-pablo-grillo-los-jefes-de-gendarmeria-a-indagatoria-15fdda04",
       "container": "18035936177911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T19:04:54.179320+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18123955669940876",
+      "published_at": "2026-12-03T19:04:59.350276+00:00"
     }
   }
 }
