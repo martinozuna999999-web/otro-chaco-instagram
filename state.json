@@ -706,9 +706,11 @@
     "6b2451b6fd844546bb0926a48e396478": {
       "slug": "lula-da-silva-y-javier-milei-otra-vez-cara-a-cara-en-la-cumbre-de-mercosur-6b2451b6",
       "container": "18035935868911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T19:03:14.271923+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18135436789774302",
+      "published_at": "2026-12-03T19:03:18.463746+00:00"
     }
   }
 }
