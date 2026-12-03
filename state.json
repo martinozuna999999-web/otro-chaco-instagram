@@ -427,9 +427,11 @@
     "3a35f3359dd143f281aa8c2096a50fe0": {
       "slug": "senadores-peronistas-ampliaron-la-denuncia-contra-milei-caputo-y-bausili-por-el-oro-d-3a35f335",
       "container": "18035930246911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:45:26.831568+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18113042189244216",
+      "published_at": "2026-12-03T18:45:30.964262+00:00"
     }
   }
 }
