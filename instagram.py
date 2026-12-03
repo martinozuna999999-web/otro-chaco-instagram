@@ -88,7 +88,7 @@ def render(a,path,photo=None):
     d.rectangle((0,1255,W,H),fill='#004680')
     d.polygon([(925,1255),(1080,1255),(1080,H),(865,H)],fill='white')
     d.polygon([(943,1255),(1080,1255),(1080,H),(883,H)],fill=green)
-    d.text((48,1302),'otrochaco.pages.dev',font=font(48,True),fill='white',anchor='lm')
+    d.text((48,1302),'otrochaco.com.ar',font=font(48,True),fill='white',anchor='lm')
     if photo is not None:
         panel=ImageOps.fit(photo,(1000,555),Image.Resampling.LANCZOS,centering=(0.5,0.38)); im.paste(panel,(40,180))
         top=752; ty=827; th=250; sy=1090
