@@ -697,9 +697,11 @@
     "74dd3fc1f1064dd5bd8251768012df6c": {
       "slug": "cronica-de-una-tragedia-anunciada-74dd3fc1",
       "container": "18035935646911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T19:02:40.454663+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18136837724502234",
+      "published_at": "2026-12-03T19:02:45.604406+00:00"
     }
   }
 }
