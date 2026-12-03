@@ -436,9 +436,11 @@
     "9d5981397c474d1f84d90939cd051fac": {
       "slug": "con-fuerte-respaldo-del-kicillofismo-roberto-baradel-asumio-al-frente-de-la-cta-de-lo-9d598139",
       "container": "18035930285911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:46:00.678585+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18096609632696241",
+      "published_at": "2026-12-03T18:46:04.660077+00:00"
     }
   }
 }
