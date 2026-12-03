@@ -517,9 +517,11 @@
     "fe8405ebcc0144d4bf90b153298e9fa5": {
       "slug": "un-sector-del-peronismo-bonaerense-se-reunio-en-ituzaingo-y-reclamo-que-cristina-kirc-fe8405eb",
       "container": "18035931911911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:51:14.903237+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18122629016018769",
+      "published_at": "2026-12-03T18:51:19.680510+00:00"
     }
   }
 }
