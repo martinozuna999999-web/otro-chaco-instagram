@@ -580,9 +580,11 @@
     "a53e93e5f8f2403aa5359d12834c5b92": {
       "slug": "laura-ubfal-revelo-el-dificil-momento-que-esta-atravesando-l-gante-entro-en-una-depre-a53e93e5",
       "container": "18035932988911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:55:11.120812+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17948579151369685",
+      "published_at": "2026-12-03T18:55:16.520762+00:00"
     }
   }
 }
