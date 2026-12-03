@@ -562,9 +562,11 @@
     "80edc87eabe0428a9ca99c2e80c62d3a": {
       "slug": "fiscalia-cdmx-recaptura-a-el-pistache-lider-de-la-union-tepito-por-delitos-contra-la--80edc87e",
       "container": "18035932721911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:54:06.047925+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18664357735044053",
+      "published_at": "2026-12-03T18:54:10.132043+00:00"
     }
   }
 }
