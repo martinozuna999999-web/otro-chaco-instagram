@@ -661,9 +661,11 @@
     "eaf56a4f5bbc41718e7e01019d2637b7": {
       "slug": "puma-cierra-su-planta-de-chamical-y-despide-a-los-ultimos-50-trabajadores-en-la-rioja-eaf56a4f",
       "container": "18035935019911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T19:00:21.151961+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18117618587466618",
+      "published_at": "2026-12-03T19:00:25.675962+00:00"
     }
   }
 }
