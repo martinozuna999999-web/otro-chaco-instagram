@@ -724,9 +724,11 @@
     "b3a54e5c7d0e47489fcf19a20dbc3b31": {
       "slug": "javier-martinez-el-hombre-fuerte-del-peronismo-reclamo-una-inmediata-respuesta-al-gob-b3a54e5c",
       "container": "18035936063911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T19:04:20.748780+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18123242845758128",
+      "published_at": "2026-12-03T19:04:24.627546+00:00"
     }
   }
 }
