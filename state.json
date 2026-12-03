@@ -508,9 +508,11 @@
     "53e50970c328481085fd30af3d5587e1": {
       "slug": "el-mdf-plantea-dos-alternativas-para-definir-la-candidatura-presidencial-del-peronism-53e50970",
       "container": "18035931734911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:50:40.490778+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17999304444067910",
+      "published_at": "2026-12-03T18:50:44.539185+00:00"
     }
   }
 }
