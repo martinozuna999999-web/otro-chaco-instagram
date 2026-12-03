@@ -652,9 +652,11 @@
     "6180dbadddeb4b5c86ca88f9a87ef761": {
       "slug": "video-topo-rodriguez-este-modelo-de-ajuste-bruto-ni-siquiera-pudo-poner-un-freno-a-la-6180dbad",
       "container": "18035934806911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:59:46.233437+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17976491247189491",
+      "published_at": "2026-12-03T18:59:52.060649+00:00"
     }
   }
 }
