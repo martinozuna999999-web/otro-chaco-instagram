@@ -418,9 +418,11 @@
     "397a85c868a64dfca3e9e9ce92b2b658": {
       "slug": "encuesta-cristina-lidera-la-imagen-positiva-y-villarruel-es-la-unica-con-saldo-a-favo-397a85c8",
       "container": "18035930192911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:44:51.709452+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18127868998923451",
+      "published_at": "2026-12-03T18:44:56.655811+00:00"
     }
   }
 }
