@@ -553,9 +553,11 @@
     "606034fe7a9c40bdbde577a52c646171": {
       "slug": "el-salvadoreno-herbert-aceituno-conquista-el-oro-mundial-por-equipos-de-parapowerlift-606034fe",
       "container": "18035932499911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:53:32.693570+00:00",
-      "template": "institutional"
+      "template": "institutional",
+      "media_id": "18089151914322218",
+      "published_at": "2026-12-03T18:53:37.216634+00:00"
     }
   }
 }
