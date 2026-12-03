@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent
 STATE = ROOT / "facebook-state.json"
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 BASE = "https://otrochaco.com.ar"
-PAGE = "61596729445185"
+PAGE = "1503777159477178"
 GRAPH = "https://graph.facebook.com/v27.0/"
 def now():
     return datetime.now(timezone.utc)
