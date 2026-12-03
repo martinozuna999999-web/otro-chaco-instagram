@@ -400,9 +400,11 @@
     "348846289a9643c9a050d6dd7fbf266b": {
       "slug": "la-cgt-ushuaia-llamo-a-unificar-esfuerzos-politicos-sindicales-y-sociales-para-recupe-34884628",
       "container": "18035930018911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T18:43:42.776223+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18104904686067574",
+      "published_at": "2026-12-03T18:43:47.184587+00:00"
     }
   }
 }
