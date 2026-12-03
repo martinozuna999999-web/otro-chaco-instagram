@@ -688,9 +688,11 @@
     "ed9a883152e141629bb79607047ab4ce": {
       "slug": "cristian-ledesma-el-enfermero-wichi-que-tiende-puentes-entre-dos-lenguas-para-cuidar--ed9a8831",
       "container": "18035935343911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T19:02:05.262944+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18146959546609490",
+      "published_at": "2026-12-03T19:02:09.905859+00:00"
     }
   }
 }
