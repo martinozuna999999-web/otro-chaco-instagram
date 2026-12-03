@@ -52,8 +52,9 @@ def api(method, edge, **params):
         raise RuntimeError("Meta rechazó la solicitud: HTTP %s, código %s, subcódigo %s." % (r.status_code, e.get("code"), e.get("error_subcode")))
     return data
 def verify():
-    if os.getenv("FB_PAGE_ID") != PAGE or not os.getenv("FB_PAGE_TOKEN"):
-        raise RuntimeError("Faltan secretos FB_PAGE_TOKEN o FB_PAGE_ID correcto.")
+    if not os.getenv("FB_PAGE_TOKEN", "").strip():
+        raise RuntimeError("Falta el secreto FB_PAGE_TOKEN.")
+    # El destino es fijo y se comprueba contra la identidad real del token en Meta.
     data = api("GET", "me", fields="id,name")
     if str(data.get("id")) != PAGE:
         raise RuntimeError("El token no corresponde a la página de Facebook de Otro Chaco.")
