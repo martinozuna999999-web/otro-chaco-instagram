@@ -382,9 +382,11 @@
     "43ddaf29c9b342f58faf8a20be78f1e8": {
       "slug": "sancion-al-presupuesto-2027-en-diputados-pero-la-oposicion-consiguio-fondos-para-univ-43ddaf29",
       "container": "18035926304911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T17:59:03.273040+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18655279639057485",
+      "published_at": "2026-12-03T17:59:08.508719+00:00"
     }
   }
 }
