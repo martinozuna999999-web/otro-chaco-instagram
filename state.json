@@ -715,9 +715,11 @@
     "3e8613a8e9ca4da3a680763e1192e37c": {
       "slug": "explosion-e-incendio-en-una-planta-petroquimica-de-comodoro-rivadavia-3e8613a8",
       "container": "18035936003911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-03T19:03:48.069866+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18068960543519989",
+      "published_at": "2026-12-03T19:03:52.128398+00:00"
     }
   }
 }
