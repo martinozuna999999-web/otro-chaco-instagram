@@ -1021,9 +1021,11 @@
     "f70cf3644f11436788bfac1af7890467": {
       "slug": "dura-replica-de-lula-a-milei-se-esta-cruzando-una-linea-roja-f70cf364",
       "container": "18036045281911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T19:03:14.618234+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18143880997702237",
+      "published_at": "2026-12-04T19:03:19.366549+00:00"
     }
   }
 }
