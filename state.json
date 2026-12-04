@@ -949,9 +949,11 @@
     "3c444438632646cc9dd3f319a1893b1b": {
       "slug": "con-milei-y-quirno-las-malvinas-estan-cada-vez-mas-lejos-3c444438",
       "container": "18036030602911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:54:10.288251+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18102725399435583",
+      "published_at": "2026-12-04T16:54:15.319194+00:00"
     }
   }
 }
