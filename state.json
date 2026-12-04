@@ -913,9 +913,11 @@
     "1244e4fb7e7643d391c87e66a6f374c5": {
       "slug": "pettovello-se-niega-a-ver-la-pobreza-real-1244e4fb",
       "container": "18036029858911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:51:43.562481+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18185145646432498",
+      "published_at": "2026-12-04T16:51:48.318554+00:00"
     }
   }
 }
