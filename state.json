@@ -985,9 +985,11 @@
     "d8c477151d4f44399514f9c8ac516200": {
       "slug": "cumbre-del-mercosur-los-discursos-de-los-presidentes-y-el-cara-a-cara-de-milei-con-lu-d8c47715",
       "container": "18036031058911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:56:42.487626+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17998621179098576",
+      "published_at": "2026-12-04T16:56:48.425936+00:00"
     }
   }
 }
