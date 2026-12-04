@@ -742,9 +742,11 @@
     "2384ac6c97e64f1394a560afeccb586f": {
       "slug": "la-voz-del-movimiento-tendra-su-espacio-destacado-2384ac6c",
       "container": "18035969051911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T04:05:31.034370+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18120131204588742",
+      "published_at": "2026-12-04T04:05:35.679119+00:00"
     }
   }
 }
