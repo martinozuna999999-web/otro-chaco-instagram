@@ -814,9 +814,11 @@
     "345dd9560138409db995a94fd3edf4ae": {
       "slug": "el-mensaje-de-milei-a-wall-street-el-plan-dolarizador-y-la-pelea-por-malvinas-345dd956",
       "container": "18036027659911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:45:00.100441+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18428622118157028",
+      "published_at": "2026-12-04T16:45:04.740236+00:00"
     }
   }
 }
