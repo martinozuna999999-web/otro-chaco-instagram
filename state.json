@@ -760,9 +760,11 @@
     "56a7b516589a4c9dbe427b81251473c5": {
       "slug": "encuentro-militante-peronista-en-caba-las-consignas-y-los-desafios-de-la-eleccion-por-56a7b516",
       "container": "18035969135911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T04:06:45.414621+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17968376931213319",
+      "published_at": "2026-12-04T04:06:51.259040+00:00"
     }
   }
 }
