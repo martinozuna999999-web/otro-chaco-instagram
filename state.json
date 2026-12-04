@@ -1003,9 +1003,11 @@
     "fd9140c161ae4e1f9eb33959e42c3e13": {
       "slug": "dolar-blue-dolar-hoy-a-cuanto-cotizan-el-viernes-4-de-diciembre-de-2026-fd9140c1",
       "container": "18036031496911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:57:57.829738+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18105357341389717",
+      "published_at": "2026-12-04T16:58:03.529633+00:00"
     }
   }
 }
