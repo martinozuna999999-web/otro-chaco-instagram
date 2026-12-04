@@ -877,9 +877,11 @@
     "7e0b0b4dda264b299898d34f59c55f09": {
       "slug": "un-fiscal-presento-una-denuncia-para-que-se-investigue-a-lla-por-apologia-del-crimen-7e0b0b4d",
       "container": "18036029039911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:49:16.759542+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18070339649622621",
+      "published_at": "2026-12-04T16:49:21.581345+00:00"
     }
   }
 }
