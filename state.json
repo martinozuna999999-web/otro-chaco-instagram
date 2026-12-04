@@ -895,9 +895,11 @@
     "6eb48bc567b849f5a42566c1e129b1e2": {
       "slug": "la-industria-con-milei-la-peor-desde-el-2016-6eb48bc5",
       "container": "18036029396911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:50:30.271911+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18001669920026625",
+      "published_at": "2026-12-04T16:50:35.412240+00:00"
     }
   }
 }
