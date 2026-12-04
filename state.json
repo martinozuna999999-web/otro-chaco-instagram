@@ -868,9 +868,11 @@
     "456d93f15b7640428e9c5fb4d1724239": {
       "slug": "el-mercosur-al-rojo-vivo-por-la-insistencia-de-milei-con-los-acuerdos-bilaterales-456d93f1",
       "container": "18036028883911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:48:39.870518+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18030173627867344",
+      "published_at": "2026-12-04T16:48:45.528889+00:00"
     }
   }
 }
