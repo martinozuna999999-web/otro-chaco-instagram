@@ -58,7 +58,6 @@ def verify():
     data = api("GET", "me", fields="id,name")
     if str(data.get("id")) != PAGE:
         raise RuntimeError("El token no corresponde a la página de Facebook de Otro Chaco.")
-    api("GET", PAGE + "/feed", fields="id", limit=1)
     print("Página verificada:", data.get("name"), PAGE)
 def articles():
     r = requests.get(BASE + "/data/list.json", params={"fb_sync": int(now().timestamp())}, timeout=(10, 30))
@@ -81,7 +80,7 @@ def main():
     mode = parser.parse_args().mode
     verify()
     if mode == "verify":
-        print("Verificación de lectura completa. No se publicó nada.")
+        print("Identidad de la página confirmada. No se publicó nada.")
         return
     arr = articles()
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {"start_at": None, "posts": {}}
