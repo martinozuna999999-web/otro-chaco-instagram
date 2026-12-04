@@ -5,8 +5,8 @@ on:
       cantidad:
         description: Máximo de publicaciones reales
         type: choice
-        options: ['10','25','50']
-        default: '50'
+        options: ['5','10','25','50']
+        default: '5'
 permissions:
   contents: write
 concurrency:
