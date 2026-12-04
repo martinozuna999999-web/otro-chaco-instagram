@@ -1012,9 +1012,11 @@
     "fd404f37c8d84d71a6c61a0be276ffea": {
       "slug": "la-cena-de-fin-de-ano-de-la-formula-1-la-tradicion-que-nacio-de-una-idea-de-lewis-ham-fd404f37",
       "container": "18036045254911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T19:02:57.428988+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18115222103238377",
+      "published_at": "2026-12-04T19:03:02.593501+00:00"
     }
   }
 }
