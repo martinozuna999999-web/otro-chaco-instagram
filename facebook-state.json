@@ -1,4 +1,10 @@
 {
   "start_at": "2026-12-04T23:59:07.645126+00:00",
-  "posts": {}
+  "posts": {
+    "bde9adaa1186464fb18ddda3970ed54e": {
+      "status": "attempted",
+      "attempt_at": "2026-12-04T23:59:09.023342+00:00",
+      "url": "https://otrochaco.com.ar/noticias/la-cgt-arranca-el-verano-con-paro-bde9adaa/"
+    }
+  }
 }
