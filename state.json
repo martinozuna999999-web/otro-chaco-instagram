@@ -931,9 +931,11 @@
     "fdfefe21648b4ffb83de539795395671": {
       "slug": "nace-en-la-matanza-la-agrupacion-peronista-por-la-educacion-y-el-trabajo-fdfefe21",
       "container": "18036029960911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:52:56.977368+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18362855764217705",
+      "published_at": "2026-12-04T16:53:02.310519+00:00"
     }
   }
 }
