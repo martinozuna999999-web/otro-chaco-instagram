@@ -823,9 +823,11 @@
     "a65382030518427cbc6c076b397dde11": {
       "slug": "boca-viaja-sin-respiro-suma-14-000-kilometros-en-dos-semanas-y-va-por-otro-paso-clave-a6538203",
       "container": "18036027833911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:45:35.393032+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18091563074307410",
+      "published_at": "2026-12-04T16:45:40.019906+00:00"
     }
   }
 }
