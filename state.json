@@ -958,9 +958,11 @@
     "531220fc24ce42d5aac719a46689805a": {
       "slug": "bullrich-aprovecho-para-volver-a-diferenciarse-de-milei-y-critico-el-video-de-los-gol-531220fc",
       "container": "18036030809911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:54:48.050339+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17999335760844418",
+      "published_at": "2026-12-04T16:54:52.626044+00:00"
     }
   }
 }
