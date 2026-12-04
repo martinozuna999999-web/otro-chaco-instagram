@@ -769,9 +769,11 @@
     "952707d9d9f94f33877d3e0b88bead4e": {
       "slug": "el-descargo-de-facundo-arana-tras-los-rumores-sobre-un-nuevo-romance-no-me-pongan-de--952707d9",
       "container": "18035969168911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T04:07:23.140138+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18137010001828388",
+      "published_at": "2026-12-04T04:07:29.364934+00:00"
     }
   }
 }
