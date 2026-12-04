@@ -994,9 +994,11 @@
     "1610f01059b64f8ea906f95ed34efea4": {
       "slug": "identificaron-en-la-perla-los-restos-de-once-desaparecidos-1610f010",
       "container": "18036031289911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:57:19.983254+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17875520790642719",
+      "published_at": "2026-12-04T16:57:24.828127+00:00"
     }
   }
 }
