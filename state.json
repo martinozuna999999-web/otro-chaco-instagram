@@ -751,9 +751,11 @@
     "6592f4184e9548d89d0efef47635c3cf": {
       "slug": "una-nueva-etapa-para-comunicar-informar-y-organizar-6592f418",
       "container": "18035969099911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T04:06:07.569673+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17970326496246519",
+      "published_at": "2026-12-04T04:06:12.773069+00:00"
     }
   }
 }
