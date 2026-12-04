@@ -850,9 +850,11 @@
     "6f94ca56bb7f49f3b8a140f27e404e03": {
       "slug": "ricardo-darin-recibio-una-prestigiosa-distincion-de-francia-me-toca-hacerme-el-superh-6f94ca56",
       "container": "18036028406911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-04T16:47:26.713533+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18660158632013106",
+      "published_at": "2026-12-04T16:47:32.026497+00:00"
     }
   }
 }
