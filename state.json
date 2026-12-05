@@ -1237,9 +1237,11 @@
     "f2fa6b04384a4d36acd391b473cc8e33": {
       "slug": "bullrich-intenta-despegarse-de-milei-f2fa6b04",
       "container": "18036171863911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T23:43:13.628408+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18363636412171714",
+      "published_at": "2026-12-05T23:43:19.028287+00:00"
     }
   }
 }
