@@ -1129,9 +1129,11 @@
     "420103bf9c3f40f081911dc9f88a87f2": {
       "slug": "milei-la-moral-y-su-obra-420103bf",
       "container": "18036148169911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T17:46:40.614867+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18104729915388293",
+      "published_at": "2026-12-05T17:46:46.669954+00:00"
     }
   }
 }
