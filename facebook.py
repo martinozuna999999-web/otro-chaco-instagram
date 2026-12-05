@@ -76,7 +76,7 @@ def save(state):
     git("push", "origin", "HEAD:" + os.environ.get("FB_BRANCH", "main"))
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("mode", choices=["verify", "preview", "test", "publish"])
+    parser.add_argument("mode", choices=["verify", "preview", "test", "publish", "initial"])
     mode = parser.parse_args().mode
     verify()
     if mode == "verify":
@@ -105,6 +105,16 @@ def main():
     limit = min(1 if mode == "test" else 2, max(0, 24 - recent))
     pending = [a for a in arr if key(a) not in state["posts"] and date(a.get("publishedAt")) >= start]
     pending.sort(key=lambda a: date(a.get("publishedAt")), reverse=mode == "test")
+    if mode == "initial":
+        if "initial_batch" not in state:
+            candidates = sorted(arr, key=lambda a: date(a.get("publishedAt")), reverse=True)
+            keys = dict.fromkeys(key(a) for a in candidates if key(a) not in state["posts"])
+            state["initial_batch"] = list(keys)[:15]
+            save(state)
+        by_key = {key(a): a for a in arr}
+        pending = [by_key[k] for k in reversed(state["initial_batch"])
+                   if k in by_key and k not in state["posts"]]
+        limit = max(0, 24 - recent)
     for a in pending[:limit]:
         k = key(a)
         record = {"status": "attempted", "attempt_at": stamp(), "url": url(a)}
