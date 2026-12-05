@@ -1174,9 +1174,11 @@
     "ea46b3026caf499699d28f5b8e585d09": {
       "slug": "con-doblete-de-agostina-holzheier-la-seleccion-despidio-el-ano-a-lo-grande-ea46b302",
       "container": "18036160595911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T19:54:59.068731+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18133087015883736",
+      "published_at": "2026-12-05T19:55:05.120781+00:00"
     }
   }
 }
