@@ -107,9 +107,11 @@
       "published_at": "2026-12-05T00:04:04.897055+00:00"
     },
     "b3bfc91dc11c4bfe8e17cac8d4c6d9c2": {
-      "status": "attempted",
+      "status": "published",
       "attempt_at": "2026-12-05T00:04:06.247288+00:00",
-      "url": "https://otrochaco.com.ar/noticias/ricardo-darin-fue-nombrado-caballero-de-la-orden-de-las-artes-y-las-letras-por-su-def-b3bfc91d/"
+      "url": "https://otrochaco.com.ar/noticias/ricardo-darin-fue-nombrado-caballero-de-la-orden-de-las-artes-y-las-letras-por-su-def-b3bfc91d/",
+      "post_id": "1503777159477178_122110760157557648",
+      "published_at": "2026-12-05T00:04:13.829769+00:00"
     }
   },
   "initial_batch": [
