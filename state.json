@@ -1138,9 +1138,11 @@
     "053a58ffceda4c6face30532a3f343e2": {
       "slug": "barracas-amplia-su-galeria-a-cielo-abierto-053a58ff",
       "container": "18036148250911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T17:46:57.298421+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18086098721725976",
+      "published_at": "2026-12-05T17:47:02.977789+00:00"
     }
   }
 }
