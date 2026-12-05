@@ -1201,9 +1201,11 @@
     "6f484b821b504b2c88a13253b227d52d": {
       "slug": "mas-inflacion-menos-crecimiento-6f484b82",
       "container": "18036166235911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T21:47:06.014108+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18101633543405077",
+      "published_at": "2026-12-05T21:47:10.885358+00:00"
     }
   }
 }
