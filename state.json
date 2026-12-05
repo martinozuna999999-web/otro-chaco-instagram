@@ -1147,9 +1147,11 @@
     "f3f43651de88492a83fc381e76f1489d": {
       "slug": "tiziano-rubens-y-van-dyck-hallazgos-millonarios-en-londres-f3f43651",
       "container": "18036153047911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T18:51:12.447063+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17968863507248959",
+      "published_at": "2026-12-05T18:51:18.085721+00:00"
     }
   }
 }
