@@ -23,9 +23,11 @@
       "published_at": "2026-12-05T00:02:34.017051+00:00"
     },
     "3c444438632646cc9dd3f319a1893b1b": {
-      "status": "attempted",
+      "status": "published",
       "attempt_at": "2026-12-05T00:02:35.216764+00:00",
-      "url": "https://otrochaco.com.ar/noticias/con-milei-y-quirno-las-malvinas-estan-cada-vez-mas-lejos-3c444438/"
+      "url": "https://otrochaco.com.ar/noticias/con-milei-y-quirno-las-malvinas-estan-cada-vez-mas-lejos-3c444438/",
+      "post_id": "1503777159477178_122110758939557648",
+      "published_at": "2026-12-05T00:02:39.496170+00:00"
     }
   },
   "initial_batch": [
