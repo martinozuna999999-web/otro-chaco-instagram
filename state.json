@@ -1075,9 +1075,11 @@
     "bde9adaa1186464fb18ddda3970ed54e": {
       "slug": "la-cgt-arranca-el-verano-con-paro-bde9adaa",
       "container": "18036085391911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T05:00:12.397387+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18039573884669035",
+      "published_at": "2026-12-05T05:00:17.312736+00:00"
     }
   }
 }
