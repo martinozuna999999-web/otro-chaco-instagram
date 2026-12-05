@@ -1120,9 +1120,11 @@
     "52ac79710e7a48dc9ae43424e6f289f7": {
       "slug": "es-un-absurdo-que-milei-que-cuestiona-la-existencia-del-mercosur-lo-presida-52ac7971",
       "container": "18036143744911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T16:50:02.283409+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18274252804306361",
+      "published_at": "2026-12-05T16:50:06.769669+00:00"
     }
   }
 }
