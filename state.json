@@ -1156,9 +1156,11 @@
     "c11b6fbfb5b7484785d3fb4fb8eb8220": {
       "slug": "presentan-ante-el-senado-una-agenda-de-soberania-nacional-por-malvinas-y-recuperacion-c11b6fbf",
       "container": "18036153080911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T18:51:28.432388+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18013807352780131",
+      "published_at": "2026-12-05T18:51:33.784499+00:00"
     }
   }
 }
