@@ -1228,8 +1228,8 @@
     "2dfc25d50df04474bf9fad7ef95fe4ec": {
       "slug": "fracasar-mejor-2dfc25d5",
       "container": "18036168641911732",
-      "status": "pending",
-      "attempt_at": "2026-12-05T22:45:16.172960+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-05T22:45:17.638395+00:00",
       "template": "photo"
     }
   }
