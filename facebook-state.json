@@ -100,9 +100,11 @@
       "published_at": "2026-12-05T00:03:56.089005+00:00"
     },
     "fc6c5dcd42ab4f3cb685a5b212aadd7d": {
-      "status": "attempted",
+      "status": "published",
       "attempt_at": "2026-12-05T00:03:57.313188+00:00",
-      "url": "https://otrochaco.com.ar/noticias/confirmaron-al-nuevo-juez-a-cargo-de-la-causa-libra-y-la-investigacion-quedo-al-borde-fc6c5dcd/"
+      "url": "https://otrochaco.com.ar/noticias/confirmaron-al-nuevo-juez-a-cargo-de-la-causa-libra-y-la-investigacion-quedo-al-borde-fc6c5dcd/",
+      "post_id": "1503777159477178_122110760031557648",
+      "published_at": "2026-12-05T00:04:04.897055+00:00"
     }
   },
   "initial_batch": [
