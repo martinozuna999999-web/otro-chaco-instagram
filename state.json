@@ -1165,9 +1165,11 @@
     "a74cbc07de664538a96ec97c0dae432c": {
       "slug": "el-senado-bonaerense-aprobo-la-atencion-integral-de-pacientes-con-fibromialgia-y-avan-a74cbc07",
       "container": "18036160562911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T19:54:41.943315+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18114896684231264",
+      "published_at": "2026-12-05T19:54:47.551657+00:00"
     }
   }
 }
