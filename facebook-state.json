@@ -44,9 +44,11 @@
       "published_at": "2026-12-05T00:02:52.461600+00:00"
     },
     "544d8c87065b4d569e0c5051cc397f71": {
-      "status": "attempted",
+      "status": "published",
       "attempt_at": "2026-12-05T00:02:53.824736+00:00",
-      "url": "https://otrochaco.com.ar/noticias/causa-judicial-por-apologia-de-la-dictadura-militar-544d8c87/"
+      "url": "https://otrochaco.com.ar/noticias/causa-judicial-por-apologia-de-la-dictadura-militar-544d8c87/",
+      "post_id": "1503777159477178_122110759209557648",
+      "published_at": "2026-12-05T00:02:58.913847+00:00"
     }
   },
   "initial_batch": [
