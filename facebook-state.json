@@ -72,9 +72,11 @@
       "published_at": "2026-12-05T00:03:22.543628+00:00"
     },
     "f70cf3644f11436788bfac1af7890467": {
-      "status": "attempted",
+      "status": "published",
       "attempt_at": "2026-12-05T00:03:23.755541+00:00",
-      "url": "https://otrochaco.com.ar/noticias/dura-replica-de-lula-a-milei-se-esta-cruzando-una-linea-roja-f70cf364/"
+      "url": "https://otrochaco.com.ar/noticias/dura-replica-de-lula-a-milei-se-esta-cruzando-una-linea-roja-f70cf364/",
+      "post_id": "1503777159477178_122110759617557648",
+      "published_at": "2026-12-05T00:03:30.910709+00:00"
     }
   },
   "initial_batch": [
