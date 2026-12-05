@@ -65,9 +65,11 @@
       "published_at": "2026-12-05T00:03:13.131021+00:00"
     },
     "fd9140c161ae4e1f9eb33959e42c3e13": {
-      "status": "attempted",
+      "status": "published",
       "attempt_at": "2026-12-05T00:03:14.391477+00:00",
-      "url": "https://otrochaco.com.ar/noticias/dolar-blue-dolar-hoy-a-cuanto-cotizan-el-viernes-4-de-diciembre-de-2026-fd9140c1/"
+      "url": "https://otrochaco.com.ar/noticias/dolar-blue-dolar-hoy-a-cuanto-cotizan-el-viernes-4-de-diciembre-de-2026-fd9140c1/",
+      "post_id": "1503777159477178_122110759515557648",
+      "published_at": "2026-12-05T00:03:22.543628+00:00"
     }
   },
   "initial_batch": [
