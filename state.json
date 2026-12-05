@@ -1071,6 +1071,13 @@
       "template": "photo",
       "media_id": "18108375563648093",
       "published_at": "2026-12-05T05:00:03.567397+00:00"
+    },
+    "bde9adaa1186464fb18ddda3970ed54e": {
+      "slug": "la-cgt-arranca-el-verano-con-paro-bde9adaa",
+      "container": "18036085391911732",
+      "status": "pending",
+      "attempt_at": "2026-12-05T05:00:11.149790+00:00",
+      "template": "photo"
     }
   }
 }
