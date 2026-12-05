@@ -1111,9 +1111,11 @@
     "8149b192572b4686a07458e2a6ea203d": {
       "slug": "secretario-de-la-cgt-por-que-un-paro-de-4-horas-el-21-de-diciembre-8149b192",
       "container": "18036143516911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T16:49:29.000292+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18109393442197923",
+      "published_at": "2026-12-05T16:49:33.905231+00:00"
     }
   }
 }
