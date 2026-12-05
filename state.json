@@ -1219,9 +1219,11 @@
     "3039ce5a8826402eaaf005a16a4e3ff2": {
       "slug": "el-escenario-pesimista-gana-posiciones-3039ce5a",
       "container": "18036168617911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T22:45:02.481098+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18173156122467304",
+      "published_at": "2026-12-05T22:45:08.161170+00:00"
     }
   }
 }
