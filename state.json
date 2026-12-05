@@ -1210,9 +1210,11 @@
     "4e7c71e262f340eebb6abaa3766b0339": {
       "slug": "la-tierra-que-devuelve-nombres-y-el-fin-de-una-ausencia-de-medio-siglo-4e7c71e2",
       "container": "18036166259911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T21:47:22.077356+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18138035935740526",
+      "published_at": "2026-12-05T21:47:26.359104+00:00"
     }
   }
 }
