@@ -1192,9 +1192,11 @@
     "0a96f10e2dfb4904ac8b6b87fdae86d6": {
       "slug": "historia-con-escuelas-0a96f10e",
       "container": "18036163307911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-05T20:49:11.540349+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17876203860641972",
+      "published_at": "2026-12-05T20:49:16.211249+00:00"
     }
   }
 }
