@@ -30,9 +30,11 @@
       "published_at": "2026-12-05T00:02:39.496170+00:00"
     },
     "531220fc24ce42d5aac719a46689805a": {
-      "status": "attempted",
+      "status": "published",
       "attempt_at": "2026-12-05T00:02:40.644972+00:00",
-      "url": "https://otrochaco.com.ar/noticias/bullrich-aprovecho-para-volver-a-diferenciarse-de-milei-y-critico-el-video-de-los-gol-531220fc/"
+      "url": "https://otrochaco.com.ar/noticias/bullrich-aprovecho-para-volver-a-diferenciarse-de-milei-y-critico-el-video-de-los-gol-531220fc/",
+      "post_id": "1503777159477178_122110758999557648",
+      "published_at": "2026-12-05T00:02:46.035140+00:00"
     }
   },
   "initial_batch": [
