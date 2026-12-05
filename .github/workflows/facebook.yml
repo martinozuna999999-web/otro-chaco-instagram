@@ -7,6 +7,9 @@ on:
         type: choice
         options: [verify, preview, test, publish]
         default: verify
+  push:
+    branches: [main]
+    paths: ['.github/workflows/facebook.yml']
   schedule:
     - cron: '17,47 * * * *'
 permissions:
@@ -21,6 +24,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -36,5 +41,5 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_ENABLED: ${{ vars.FB_ENABLED }}
           FB_BRANCH: ${{ github.ref_name }}
-          MODE: ${{ inputs.mode || 'publish' }}
+          MODE: ${{ github.event_name == 'push' && 'initial' || inputs.mode || 'publish' }}
         run: python -u facebook.py "$MODE"
