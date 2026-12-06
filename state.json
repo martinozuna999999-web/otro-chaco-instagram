@@ -1471,9 +1471,11 @@
     "8bab43586ae24b659754dece7110055c": {
       "slug": "el-partido-del-ano-se-juega-en-arroyito-8bab4358",
       "container": "18036270647911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T19:53:21.007086+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18105804998545145",
+      "published_at": "2026-12-06T19:53:26.450932+00:00"
     }
   }
 }
