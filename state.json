@@ -1552,9 +1552,11 @@
     "58e471d25a5142b0bf095a5d7e98351d": {
       "slug": "partido-justicialista-de-neuquen-58e471d2",
       "container": "18036284498911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T23:43:57.280965+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18444338140179611",
+      "published_at": "2026-12-06T23:44:02.335975+00:00"
     }
   }
 }
