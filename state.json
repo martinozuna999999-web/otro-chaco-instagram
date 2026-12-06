@@ -1453,9 +1453,11 @@
     "a1673769b9214faa9f5df7568f3c0f46": {
       "slug": "el-dia-que-el-mileismo-invadio-rosario-a1673769",
       "container": "18036266129911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T18:49:28.617303+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18123959072070259",
+      "published_at": "2026-12-06T18:49:33.796741+00:00"
     }
   }
 }
