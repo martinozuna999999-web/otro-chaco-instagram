@@ -1534,9 +1534,11 @@
     "8ca47dfac5b0460ead39dd105ed702b8": {
       "slug": "un-supermercado-britanico-abrio-en-las-islas-malvinas-y-exhibio-un-retrato-de-margare-8ca47dfa",
       "container": "18036280580911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T22:46:12.962206+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18349814761253353",
+      "published_at": "2026-12-06T22:46:18.384900+00:00"
     }
   }
 }
