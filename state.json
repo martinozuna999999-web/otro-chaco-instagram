@@ -1390,9 +1390,11 @@
     "339c436400fe4ea6ab2ba6698e1cdf96": {
       "slug": "policias-que-honran-su-deber-339c4364",
       "container": "18036210419911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T08:51:05.754503+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18473993995188784",
+      "published_at": "2026-12-06T08:51:11.149182+00:00"
     }
   }
 }
