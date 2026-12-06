@@ -1264,9 +1264,11 @@
     "6535c8a7bb5447b485da14f182b23ec4": {
       "slug": "se-conformo-el-consejo-asesor-de-discapacidad-6535c8a7",
       "container": "18036176756911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T01:04:16.893621+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18136520839873827",
+      "published_at": "2026-12-06T01:04:21.645069+00:00"
     }
   }
 }
