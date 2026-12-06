@@ -1408,9 +1408,11 @@
     "00d02e179a674383b2c5d46a9f97e035": {
       "slug": "cayo-en-dock-sud-un-albanes-de-24-anos-acusado-de-liderar-la-conexion-de-una-banda-na-00d02e17",
       "container": "18036214790911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T09:53:21.224238+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18224143225353503",
+      "published_at": "2026-12-06T09:53:26.361248+00:00"
     }
   }
 }
