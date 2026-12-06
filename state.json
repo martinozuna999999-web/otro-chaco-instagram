@@ -1480,9 +1480,11 @@
     "86ebb49b0b4b4068be7d36a326539a55": {
       "slug": "juan-andres-romanazzi-lo-que-esta-vivo-emana-poesia-86ebb49b",
       "container": "18036270680911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T19:53:37.925231+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17965757673000152",
+      "published_at": "2026-12-06T19:53:43.034967+00:00"
     }
   }
 }
