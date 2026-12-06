@@ -1498,9 +1498,11 @@
     "e0fbe087f47e4e20993fcc648c2c38d6": {
       "slug": "un-modelo-que-empobrece-e0fbe087",
       "container": "18036273389911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T20:49:01.013920+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18160640125525457",
+      "published_at": "2026-12-06T20:49:05.334316+00:00"
     }
   }
 }
