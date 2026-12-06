@@ -1462,9 +1462,11 @@
     "c8f3e6f0d2af489aa87ffebeb252326c": {
       "slug": "una-jornada-de-memoria-y-resistencia-frente-al-domicilio-de-cristina-kirchner-c8f3e6f0",
       "container": "18036266177911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T18:49:44.649162+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18238776535322468",
+      "published_at": "2026-12-06T18:49:49.704525+00:00"
     }
   }
 }
