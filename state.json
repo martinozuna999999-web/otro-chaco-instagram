@@ -1507,9 +1507,11 @@
     "c5d1532f91624f72a6aff60bebbb7f44": {
       "slug": "asesinaron-a-una-joven-y-sospechan-de-su-expareja-c5d1532f",
       "container": "18036277610911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T21:47:49.513598+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18016496336994556",
+      "published_at": "2026-12-06T21:47:54.491294+00:00"
     }
   }
 }
