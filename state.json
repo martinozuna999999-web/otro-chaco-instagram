@@ -1336,9 +1336,11 @@
     "5c09a57b116c46798b0ba77f95ed7776": {
       "slug": "horoscopo-como-sera-tu-semana-del-6-al-12-de-diciembre-de-2026-5c09a57b",
       "container": "18036197636911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T05:34:05.396752+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18142912867629142",
+      "published_at": "2026-12-06T05:34:10.481771+00:00"
     }
   }
 }
