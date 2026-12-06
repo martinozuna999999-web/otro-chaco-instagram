@@ -1363,9 +1363,11 @@
     "f56a5790b71749669f53d424eef72312": {
       "slug": "horoscopo-de-hoy-domingo-06-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el--f56a5790",
       "container": "18036206432911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T07:49:12.710740+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18141293842630220",
+      "published_at": "2026-12-06T07:49:19.113406+00:00"
     }
   }
 }
