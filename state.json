@@ -1516,9 +1516,11 @@
     "2569b9e111d44efa9b74dddd2e6337b3": {
       "slug": "las-fal-vienen-a-ser-como-las-afjp-de-los-despidos-2569b9e1",
       "container": "18036277637911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T21:48:05.766094+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18000085070874808",
+      "published_at": "2026-12-06T21:48:10.494022+00:00"
     }
   }
 }
