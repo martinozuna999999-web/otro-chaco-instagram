@@ -1309,9 +1309,11 @@
     "a878816126334a7e90af64f8521f59ac": {
       "slug": "el-intendente-facundo-diz-participo-del-4-encuentro-provincial-del-programa-puentes-a8788161",
       "container": "18036192779911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T04:36:35.881879+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18091943000287766",
+      "published_at": "2026-12-06T04:36:40.605185+00:00"
     }
   }
 }
