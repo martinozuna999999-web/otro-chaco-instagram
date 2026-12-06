@@ -1381,9 +1381,11 @@
     "b344c28613e04df0b23012b8922b8027": {
       "slug": "cartas-de-lectores-escuchar-al-papa-justicia-e-ideologia-feriados-por-doquier-b344c286",
       "container": "18036210395911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T08:50:48.593590+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18134269702698422",
+      "published_at": "2026-12-06T08:50:54.207768+00:00"
     }
   }
 }
