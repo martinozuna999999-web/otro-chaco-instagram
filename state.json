@@ -1489,9 +1489,11 @@
     "40b1123724214d2392bc9a1907c3c41b": {
       "slug": "casacion-requirio-avanzar-sin-demoras-hacia-el-juicio-oral-del-gendarme-hector-guerre-40b11237",
       "container": "18036273353911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T20:48:47.589842+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18144953194713780",
+      "published_at": "2026-12-06T20:48:52.316988+00:00"
     }
   }
 }
