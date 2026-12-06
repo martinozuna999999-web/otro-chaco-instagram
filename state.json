@@ -1444,9 +1444,11 @@
     "2abbb21c8f674cb09ce2c1b67a4751f8": {
       "slug": "perdimos-a-un-imprescindible-2abbb21c",
       "container": "18036259352911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T17:45:18.170780+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18082215518746724",
+      "published_at": "2026-12-06T17:45:22.624260+00:00"
     }
   }
 }
