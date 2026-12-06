@@ -1255,9 +1255,11 @@
     "39489f098c744e449f84d895d9151f65": {
       "slug": "condenaron-al-policia-que-mato-a-un-docente-que-trabajaba-como-chofer-39489f09",
       "container": "18036176642911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T01:04:01.547716+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18446141539181902",
+      "published_at": "2026-12-06T01:04:05.839335+00:00"
     }
   }
 }
