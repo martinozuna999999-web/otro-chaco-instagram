@@ -1426,9 +1426,11 @@
     "da56987513e8402a84b0f0b73c559117": {
       "slug": "la-pobreza-es-ideologica-y-politica-da569875",
       "container": "18036220745911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T10:53:40.265798+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18119456288117882",
+      "published_at": "2026-12-06T10:53:44.742770+00:00"
     }
   }
 }
