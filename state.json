@@ -1291,8 +1291,8 @@
     "75b2723ee6cb48d0b922b31b6b3e848e": {
       "slug": "el-museo-de-bellas-artes-invita-a-conocer-las-obras-del-63-salon-provincial-de-artes--75b2723e",
       "container": "18036188423911732",
-      "status": "pending",
-      "attempt_at": "2026-12-06T03:30:02.865443+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-06T03:30:04.961485+00:00",
       "template": "photo"
     }
   }
