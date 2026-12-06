@@ -1399,9 +1399,11 @@
     "e1538dee859140c08d51a261f1b0623a": {
       "slug": "que-aplauden-e1538dee",
       "container": "18036214751911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T09:53:03.768721+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18068022617527258",
+      "published_at": "2026-12-06T09:53:09.261382+00:00"
     }
   }
 }
