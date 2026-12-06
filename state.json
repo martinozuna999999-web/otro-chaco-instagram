@@ -1435,9 +1435,11 @@
     "903e8991d2814b8c9de3775e4c1563d0": {
       "slug": "bullrich-se-sube-el-precio-y-apuesta-al-acuerdo-con-macri-903e8991",
       "container": "18036259328911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-06T17:45:04.163909+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18049805798684817",
+      "published_at": "2026-12-06T17:45:08.782601+00:00"
     }
   }
 }
