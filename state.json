@@ -1687,9 +1687,11 @@
     "4609a0b9840c4abfa5ba2d69c00eec11": {
       "slug": "florencia-abbate-todos-estamos-entramados-en-una-red-cosmica-4609a0b9",
       "container": "18036341876911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T13:14:39.048221+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18136038059497216",
+      "published_at": "2026-12-07T13:14:44.105140+00:00"
     }
   }
 }
