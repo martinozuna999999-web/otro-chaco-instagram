@@ -1633,9 +1633,11 @@
     "cb8843f71007462ebb9a65f76a5e8d15": {
       "slug": "ya-son-mas-de-80-los-muertos-por-los-ataques-contra-aldeas-en-el-centro-de-nigeria-cb8843f7",
       "container": "18036320156911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T08:44:09.764956+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17959692792037112",
+      "published_at": "2026-12-07T08:44:15.272714+00:00"
     }
   }
 }
