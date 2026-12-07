@@ -1678,9 +1678,11 @@
     "d74713982b44413990030bfd50016219": {
       "slug": "kill-jackie-por-universal-hiperviolencia-y-estilizacion-d7471398",
       "container": "18036333269911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T11:38:04.587049+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18112468307196479",
+      "published_at": "2026-12-07T11:38:11.141673+00:00"
     }
   }
 }
