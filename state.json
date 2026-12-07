@@ -1606,9 +1606,11 @@
     "80bc913fdb4445e684929519253563be": {
       "slug": "el-penal-de-montero-a-copetti-en-el-inicio-de-rosario-central-vs-boca-del-siga-siga-d-80bc913f",
       "container": "18036305903911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T05:20:03.606635+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18020078501987402",
+      "published_at": "2026-12-07T05:20:09.433544+00:00"
     }
   }
 }
