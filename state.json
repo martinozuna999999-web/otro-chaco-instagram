@@ -1642,9 +1642,11 @@
     "854cec450c944e2191403458f71335da": {
       "slug": "renuncio-el-ministro-de-trabajo-de-bolivia-tras-sus-dichos-machistas-854cec45",
       "container": "18036320183911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T08:44:26.996841+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18128729221904500",
+      "published_at": "2026-12-07T08:44:32.377766+00:00"
     }
   }
 }
