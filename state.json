@@ -1669,8 +1669,8 @@
     "6c864fb0117f44429c636aaeed0a011e": {
       "slug": "programados-6c864fb0",
       "container": "18036333224911732",
-      "status": "pending",
-      "attempt_at": "2026-12-07T11:37:39.226486+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-07T11:37:41.165912+00:00",
       "template": "photo"
     }
   }
