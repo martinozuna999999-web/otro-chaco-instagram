@@ -1561,9 +1561,11 @@
     "da5fe88377c44dac93382e9042360290": {
       "slug": "el-peronismo-tucumano-sella-su-unidad-estrategica-blinda-la-formula-jaldo-acevedo-y-s-da5fe883",
       "container": "18036289970911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T01:07:12.475518+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18113072624266737",
+      "published_at": "2026-12-07T01:07:17.336805+00:00"
     }
   }
 }
