@@ -1615,9 +1615,11 @@
     "75b5bf3524504d12a30ac67bfcb52b10": {
       "slug": "barcelona-marinera-como-se-reinvento-la-ciudad-de-cara-al-mediterraneo-75b5bf35",
       "container": "18036310499911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T06:52:44.451452+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18214273222320195",
+      "published_at": "2026-12-07T06:52:50.831881+00:00"
     }
   }
 }
