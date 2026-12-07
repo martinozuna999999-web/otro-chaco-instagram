@@ -1741,9 +1741,11 @@
     "b7a0c4c62f40470980d8f84fbc98ae56": {
       "slug": "un-incendio-de-pastizales-en-luracatao-consumio-dos-mil-hectareas-b7a0c4c6",
       "container": "18036364577911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T17:07:42.380671+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18120827144044370",
+      "published_at": "2026-12-07T17:07:48.399321+00:00"
     }
   }
 }
