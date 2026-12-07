@@ -1705,9 +1705,11 @@
     "9181d28be2424e34a88bf7410b1356ff": {
       "slug": "triunfo-sin-sobresaltos-para-ir-a-la-plata-por-el-titulo-9181d28b",
       "container": "18036351908911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T14:46:02.507818+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18059781329809951",
+      "published_at": "2026-12-07T14:46:08.038386+00:00"
     }
   }
 }
