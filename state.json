@@ -1795,9 +1795,11 @@
     "ed0ef268303e492497d1a3704f8e855e": {
       "slug": "reivindicacion-de-guillermo-moreno-y-julio-de-vido-perseguidos-por-peronistas-consecu-ed0ef268",
       "container": "18036391046911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T23:56:31.903880+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18062108597805330",
+      "published_at": "2026-12-07T23:56:36.529107+00:00"
     }
   }
 }
