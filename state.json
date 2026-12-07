@@ -1759,9 +1759,11 @@
     "44bc2b42eba14dc7a1dfd88e29656d89": {
       "slug": "claudio-chiqui-tapia-del-corazon-del-ascenso-argentino-a-la-cima-del-mundo-marcando-u-44bc2b42",
       "container": "18036370634911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T18:28:14.947379+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18038672498888579",
+      "published_at": "2026-12-07T18:28:19.634000+00:00"
     }
   }
 }
