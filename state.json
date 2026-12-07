@@ -1624,9 +1624,11 @@
     "d1946cfce1014a74b249b4e62e80dedf": {
       "slug": "de-santucho-a-walsh-d1946cfc",
       "container": "18036310520911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T06:53:01.592142+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17935477236167527",
+      "published_at": "2026-12-07T06:53:07.669885+00:00"
     }
   }
 }
