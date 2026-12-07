@@ -1777,9 +1777,11 @@
     "c5120dd16e224549b27a158b9a1c4c90": {
       "slug": "los-que-mandan-agencia-paco-urondo-c5120dd1",
       "container": "18036387644911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T23:00:30.404548+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17985070026137872",
+      "published_at": "2026-12-07T23:00:35.124141+00:00"
     }
   }
 }
