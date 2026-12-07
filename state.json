@@ -1696,9 +1696,11 @@
     "f6a5cceb277d4f828439dda7ad3de53b": {
       "slug": "el-cuidado-personal-tambien-cae-en-la-logica-del-rendimiento-f6a5cceb",
       "container": "18036341927911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-07T13:14:54.594085+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17960240613276773",
+      "published_at": "2026-12-07T13:15:07.710619+00:00"
     }
   }
 }
