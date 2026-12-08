@@ -2074,9 +2074,11 @@
     "b15df8e1350943e28f2a26d62fa3175a": {
       "slug": "el-dia-que-el-papa-francisco-respaldo-a-agustin-salvia-en-el-vaticano-con-leon-xiv-co-b15df8e1",
       "container": "18036486962911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T18:21:44.598767+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18001073376047967",
+      "published_at": "2026-12-08T18:21:50.310281+00:00"
     }
   }
 }
