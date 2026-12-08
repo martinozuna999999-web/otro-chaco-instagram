@@ -2020,9 +2020,11 @@
     "6b3166433c48460b96aa0e8d8a74a26e": {
       "slug": "argentina-ganaba-2-0-espana-se-lo-empato-y-lo-elimino-por-penales-para-mantener-la-ma-6b316643",
       "container": "18036465521911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T15:01:18.673698+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18078890033758782",
+      "published_at": "2026-12-08T15:01:23.757379+00:00"
     }
   }
 }
