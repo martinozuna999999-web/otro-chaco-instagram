@@ -1966,9 +1966,11 @@
     "888d6d4372c3420fbc4aed06f454e09e": {
       "slug": "lucas-cabello-no-me-sueno-en-silla-de-ruedas-siempre-me-veo-parado-888d6d43",
       "container": "18036443435911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T11:31:28.091984+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18172710379476035",
+      "published_at": "2026-12-08T11:31:32.716867+00:00"
     }
   }
 }
