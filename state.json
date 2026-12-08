@@ -2083,9 +2083,11 @@
     "371d2b7411bb4d40a973f8de10c33abf": {
       "slug": "lula-propone-un-impuesto-a-las-grandes-tecnologicas-y-busca-calmar-al-mercado-371d2b74",
       "container": "18036492554911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T19:38:02.779762+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18135662935776862",
+      "published_at": "2026-12-08T19:38:07.753641+00:00"
     }
   }
 }
