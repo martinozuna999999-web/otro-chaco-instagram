@@ -1948,9 +1948,11 @@
     "19dbcfe0b8324970bd0eee49d1d88441": {
       "slug": "el-fin-de-charly-garcia-19dbcfe0",
       "container": "18036435761911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T10:10:42.720162+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18063839789803679",
+      "published_at": "2026-12-08T10:10:47.295307+00:00"
     }
   }
 }
