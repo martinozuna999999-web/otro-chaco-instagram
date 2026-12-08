@@ -1921,9 +1921,11 @@
     "1820952690d94bc8975d8ef8fc6d4e4e": {
       "slug": "la-destruccion-devastadora-del-modelo-economico-libertario-18209526",
       "container": "18036429128911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T08:47:46.537620+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18022062737744869",
+      "published_at": "2026-12-08T08:47:52.504510+00:00"
     }
   }
 }
