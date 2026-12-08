@@ -1849,9 +1849,11 @@
     "4b8aa782b40d410f8493a8518a1a29ad": {
       "slug": "nayla-siancha-deberiamos-hacer-politica-buscando-la-felicidad-de-las-personas-4b8aa782",
       "container": "18036408371911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T04:01:05.281593+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18118456610129212",
+      "published_at": "2026-12-08T04:01:11.093386+00:00"
     }
   }
 }
