@@ -1939,9 +1939,11 @@
     "d8e313e185c343c5b241e9229401daef": {
       "slug": "edita-cumple-10-anos-en-la-plata-una-decada-de-crecimiento-y-trabajo-colectivo-alrede-d8e313e1",
       "container": "18036435719911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T10:10:24.021017+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18032260715920590",
+      "published_at": "2026-12-08T10:10:29.862685+00:00"
     }
   }
 }
