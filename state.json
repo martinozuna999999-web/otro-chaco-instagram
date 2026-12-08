@@ -2065,9 +2065,11 @@
     "c7cb666fbb434d88998af479659a191f": {
       "slug": "miguel-calvete-volvera-a-declarar-en-la-causa-andis-por-los-supuestos-sobornos-a-dieg-c7cb666f",
       "container": "18036486932911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T18:21:27.586253+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18147597376526296",
+      "published_at": "2026-12-08T18:21:33.552651+00:00"
     }
   }
 }
