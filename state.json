@@ -1984,9 +1984,11 @@
     "afbf87ddbdb14b67a2e1067936351448": {
       "slug": "romero-cuestiono-al-juez-flores-y-anticipo-un-proyecto-de-ley-para-prohibir-la-activi-afbf87dd",
       "container": "18036449102911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T12:36:00.199497+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18157356286541251",
+      "published_at": "2026-12-08T12:36:05.341114+00:00"
     }
   }
 }
