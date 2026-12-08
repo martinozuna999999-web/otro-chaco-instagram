@@ -1876,9 +1876,11 @@
     "78317e901362453d8bf70af5bc6af86e": {
       "slug": "mi-mas-sin-sentido-pesame-el-nuevo-espectaculo-de-la-murga-la-notalpie-78317e90",
       "container": "18036413330911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T05:06:29.087672+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18039811340893510",
+      "published_at": "2026-12-08T05:06:33.928689+00:00"
     }
   }
 }
