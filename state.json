@@ -2056,9 +2056,11 @@
     "d69e058c4b61426e9e331adfb95369a0": {
       "slug": "rdeco-el-40-del-consumo-en-supermercados-se-paga-con-tarjeta-de-credito-y-crece-la-pr-d69e058c",
       "container": "18036481091911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T17:09:45.986288+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18460983910125902",
+      "published_at": "2026-12-08T17:09:50.773694+00:00"
     }
   }
 }
