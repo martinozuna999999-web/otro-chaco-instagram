@@ -2002,9 +2002,11 @@
     "f8b17976ce5a4e1a8a171172db3b74d8": {
       "slug": "fallecio-alejandro-pilar-historico-docente-y-uno-de-los-primeros-graduados-de-ingenie-f8b17976",
       "container": "18036457109911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T13:52:12.365926+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17872951008660491",
+      "published_at": "2026-12-08T13:52:18.241705+00:00"
     }
   }
 }
