@@ -2011,9 +2011,11 @@
     "cfb21c44f8194e9194ddff067c3ed36f": {
       "slug": "zdero-anuncio-la-construccion-de-un-nuevo-centro-de-desarrollo-productivo-cfb21c44",
       "container": "18036465497911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T15:01:02.874729+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18035742833681674",
+      "published_at": "2026-12-08T15:01:08.651914+00:00"
     }
   }
 }
