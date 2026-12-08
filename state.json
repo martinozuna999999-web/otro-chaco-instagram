@@ -1822,9 +1822,11 @@
     "8bb2dfc9198f437db88a6ce3131327f9": {
       "slug": "el-nuevo-orden-internacional-y-los-resultados-de-la-cumbre-de-shenzhen-8bb2dfc9",
       "container": "18036395588911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T01:09:37.234521+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18122344099966819",
+      "published_at": "2026-12-08T01:09:42.328091+00:00"
     }
   }
 }
