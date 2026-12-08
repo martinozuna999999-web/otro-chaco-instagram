@@ -1813,9 +1813,11 @@
     "9695c9147ae5494eb61d300674f77a62": {
       "slug": "gano-lula-perdio-trump-y-vino-el-papa-ahora-que-9695c914",
       "container": "18036395513911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T01:09:20.306302+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18649564525011496",
+      "published_at": "2026-12-08T01:09:26.262667+00:00"
     }
   }
 }
