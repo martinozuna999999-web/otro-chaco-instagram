@@ -2092,9 +2092,11 @@
     "ef17e68ee2e24aac9ceed3eb94bc33e5": {
       "slug": "una-noche-de-cristal-biodrama-ricotero-en-el-margarita-xirgu-ef17e68e",
       "container": "18036492608911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T19:38:18.593374+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17959753518318497",
+      "published_at": "2026-12-08T19:38:23.472102+00:00"
     }
   }
 }
