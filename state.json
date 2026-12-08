@@ -1858,9 +1858,11 @@
     "d0d5e52cf7ef4e588546275eb52b9585": {
       "slug": "atilra-anuncio-una-movilizacion-por-la-audiencia-de-quiebra-de-sancor-d0d5e52c",
       "container": "18036408398911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T04:01:21.088164+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18060446000811886",
+      "published_at": "2026-12-08T04:01:25.997515+00:00"
     }
   }
 }
