@@ -1840,9 +1840,11 @@
     "17dea871241148d8a9db6e7f2ca7c755": {
       "slug": "los-que-mandan-17dea871",
       "container": "18036403361911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T02:40:28.824621+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18117287510617691",
+      "published_at": "2026-12-08T02:40:33.959872+00:00"
     }
   }
 }
