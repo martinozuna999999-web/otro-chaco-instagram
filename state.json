@@ -1894,9 +1894,11 @@
     "549844235d094cbe8007d33ef466bc50": {
       "slug": "atilra-continuamos-trabajando-por-el-futuro-de-sancor-y-la-defensa-de-los-puestos-de--54984423",
       "container": "18036418121911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T06:04:38.699420+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17923366668467193",
+      "published_at": "2026-12-08T06:04:43.737018+00:00"
     }
   }
 }
