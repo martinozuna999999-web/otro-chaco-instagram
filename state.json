@@ -1899,6 +1899,13 @@
       "template": "photo",
       "media_id": "17923366668467193",
       "published_at": "2026-12-08T06:04:43.737018+00:00"
+    },
+    "41c34700de5b4126a045c96085b70fd5": {
+      "slug": "lo-que-esconde-el-aumento-del-costo-de-vida-del-indec-41c34700",
+      "container": "18036422405911732",
+      "status": "pending",
+      "attempt_at": "2026-12-08T07:19:00.633916+00:00",
+      "template": "photo"
     }
   }
 }
