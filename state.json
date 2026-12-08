@@ -2038,9 +2038,11 @@
     "550d11ad114541b8af7fba936492651b": {
       "slug": "el-video-de-agustin-salvia-con-francisco-y-prevost-que-se-viralizo-en-medio-de-la-ten-550d11ad",
       "container": "18036471872911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-08T16:02:48.891088+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18151148113582299",
+      "published_at": "2026-12-08T16:02:55.221546+00:00"
     }
   }
 }
