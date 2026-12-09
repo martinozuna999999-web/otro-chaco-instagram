@@ -2119,9 +2119,11 @@
     "50a57041816d4bba8bdde49fbb40d01b": {
       "slug": "milei-sugirio-una-posible-recompra-de-deuda-uno-puede-explorar-hacer-un-rescate-50a57041",
       "container": "18036607859911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-09T21:38:37.285568+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18102629519655576",
+      "published_at": "2026-12-09T21:38:42.360868+00:00"
     }
   }
 }
