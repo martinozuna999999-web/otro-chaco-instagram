@@ -2101,9 +2101,11 @@
     "0f487bf25eb34db995579534864c60bb": {
       "slug": "javier-martinez-cerrara-el-ano-con-un-encuentro-en-el-pj-y-la-mirada-puesta-en-2027-0f487bf2",
       "container": "18036538280911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-09T06:36:04.298973+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17893419126688999",
+      "published_at": "2026-12-09T06:36:10.839687+00:00"
     }
   }
 }
