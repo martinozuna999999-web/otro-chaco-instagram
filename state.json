@@ -2128,9 +2128,11 @@
     "2792b8f711634988b77e730d66592da1": {
       "slug": "baja-el-riesgo-pais-argentino-en-medio-de-una-mejora-del-clima-internacional-2792b8f7",
       "container": "18036607910911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-09T21:38:52.902235+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17998406799118744",
+      "published_at": "2026-12-09T21:38:58.004680+00:00"
     }
   }
 }
