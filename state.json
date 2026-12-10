@@ -2137,9 +2137,11 @@
     "5bc2fee18dd344cc8cb37dcd66b6f79d": {
       "slug": "de-ocho-meses-a-cuatro-anos-denuncian-abandono-de-un-centro-infantil-en-presidente-pe-5bc2fee1",
       "container": "18036668588911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-10T10:19:00.246727+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17958172368082906",
+      "published_at": "2026-12-10T10:19:06.362219+00:00"
     }
   }
 }
