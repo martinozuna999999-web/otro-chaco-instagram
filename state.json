@@ -2155,9 +2155,11 @@
     "9b2a9fe7ddfe4a6d857e6597fb8cab5c": {
       "slug": "de-ninguna-manera-voy-a-renunciar-agustin-salvia-resiste-a-la-presion-de-milei-y-conf-9b2a9fe7",
       "container": "18036769046911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-11T03:46:49.824234+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18121913627321962",
+      "published_at": "2026-12-11T03:46:54.851913+00:00"
     }
   }
 }
