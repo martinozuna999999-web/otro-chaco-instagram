@@ -2164,9 +2164,11 @@
     "aae8d91f40074365a2cad7ec4f7a46bc": {
       "slug": "la-uca-respaldo-a-agustin-salvia-tras-los-ataques-de-javier-milei-por-la-medicion-de--aae8d91f",
       "container": "18036769070911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-11T03:47:04.376915+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18137833795774424",
+      "published_at": "2026-12-11T03:47:09.551833+00:00"
     }
   }
 }
