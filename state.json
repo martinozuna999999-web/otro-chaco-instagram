@@ -2200,9 +2200,11 @@
     "50ddaf4c9e8f4e9b808f3af5dd6cc605": {
       "slug": "milei-no-tendra-candidato-a-gobernador-en-neuquen-lla-ira-solo-con-listas-cortas-en-l-50ddaf4c",
       "container": "18036935075911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-12T10:58:10.591871+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18044145647851142",
+      "published_at": "2026-12-12T10:58:16.152886+00:00"
     }
   }
 }
