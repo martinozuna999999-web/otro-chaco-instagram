@@ -2236,9 +2236,11 @@
     "904fc0065da64a3dac1a034055ff9c41": {
       "slug": "anses-semana-del-14-al-18-estas-son-las-fechas-de-cobro-para-jubilados-y-pensionados--904fc006",
       "container": "18037113314911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-13T17:24:41.071215+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18014588958005940",
+      "published_at": "2026-12-13T17:24:46.803196+00:00"
     }
   }
 }
