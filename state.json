@@ -2209,9 +2209,11 @@
     "2312d8c2bf8b4056b1576715b7bf12cb": {
       "slug": "duro-comunicado-de-la-libertad-avanza-de-santa-cruz-por-la-muerte-de-maximiliano-krug-2312d8c2",
       "container": "18037028765911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-13T02:42:44.412678+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17983874703133060",
+      "published_at": "2026-12-13T02:42:50.137298+00:00"
     }
   }
 }
