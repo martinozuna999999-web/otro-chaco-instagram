@@ -2218,9 +2218,11 @@
     "76ed2c2a474441528e34edb2460ac59d": {
       "slug": "la-tapa-del-diario-perfil-del-sabado-12-de-diciembre-de-2026-76ed2c2a",
       "container": "18037028792911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-13T02:43:00.993216+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18089093738363201",
+      "published_at": "2026-12-13T02:43:07.334948+00:00"
     }
   }
 }
