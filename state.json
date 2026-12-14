@@ -2245,9 +2245,11 @@
     "cb7fdc84f6c04db496c67a009df6e075": {
       "slug": "felipe-pigna-y-la-memoria-del-2001-una-crisis-narrada-desde-la-historieta-cb7fdc84",
       "container": "18037180190911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-14T07:10:16.818880+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18361571704270092",
+      "published_at": "2026-12-14T07:10:22.209673+00:00"
     }
   }
 }
