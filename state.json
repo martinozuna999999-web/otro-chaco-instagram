@@ -2254,9 +2254,11 @@
     "8771c7d3a664443b9bc193dc4824576b": {
       "slug": "la-diputada-de-la-sota-participo-del-festival-chau-milei-y-llamo-a-construir-una-alte-8771c7d3",
       "container": "18037180232911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-14T07:10:33.282330+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18018778334971043",
+      "published_at": "2026-12-14T07:10:37.990897+00:00"
     }
   }
 }
