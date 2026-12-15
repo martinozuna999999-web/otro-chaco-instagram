@@ -2398,9 +2398,11 @@
     "170b15e444c34a0fbc4d1eee1d39586d": {
       "slug": "en-noviembre-abajo-del-2-170b15e4",
       "container": "18037321481911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:44:56.459294+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18508226989106031",
+      "published_at": "2026-12-15T12:45:02.315376+00:00"
     }
   }
 }
