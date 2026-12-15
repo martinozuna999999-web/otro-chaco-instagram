@@ -2497,9 +2497,11 @@
     "dc9252e4803f4dd7a0414258277fb9fd": {
       "slug": "el-papa-francisco-el-rol-de-la-universidad-y-la-intolerancia-a-la-verdad-dc9252e4",
       "container": "18037323842911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:52:34.412826+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18394906990230360",
+      "published_at": "2026-12-15T12:52:43.147364+00:00"
     }
   }
 }
