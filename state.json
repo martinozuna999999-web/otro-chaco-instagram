@@ -2335,9 +2335,11 @@
     "3d45f776dc464617a377c90165e0a152": {
       "slug": "la-carga-de-ingresos-brutos-sobre-el-comercio-mayorista-subio-casi-50-desde-2010-en-p-3d45f776",
       "container": "18037320158911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:40:07.831045+00:00",
-      "template": "institutional"
+      "template": "institutional",
+      "media_id": "17931919809433269",
+      "published_at": "2026-12-15T12:40:14.757976+00:00"
     }
   }
 }
