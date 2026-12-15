@@ -2362,9 +2362,11 @@
     "951f3b7b2248423382c2c471966a3398": {
       "slug": "todo-listo-para-la-segunda-edicion-del-road-to-australia-951f3b7b",
       "container": "18037320809911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:42:13.774195+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17971082721211130",
+      "published_at": "2026-12-15T12:42:19.122377+00:00"
     }
   }
 }
