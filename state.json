@@ -2470,9 +2470,11 @@
     "8b51f9b6117e435d92a0c6812b45dc93": {
       "slug": "nueva-marcha-para-exigir-justicia-por-fernanda-denisse-y-zoe-8b51f9b6",
       "container": "18037323143911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:50:26.457437+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17920325352512699",
+      "published_at": "2026-12-15T12:50:31.849620+00:00"
     }
   }
 }
