@@ -234,7 +234,7 @@ def verify():
     raise RuntimeError('No se pudo verificar la cuenta: '+str(last))
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('mode',choices=['preview','publish','demo','verify']); ap.add_argument('--slug',default=''); args=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('mode',choices=['preview','publish','demo','verify']); ap.add_argument('--slug',default=''); ap.add_argument('--campaign-now',action='store_true'); args=ap.parse_args()
     if args.mode=='verify':
         verify(); return
     if args.mode=='demo':
@@ -256,6 +256,17 @@ def main():
     if not state['start_at']:
         state['start_at']=stamp(); persist(state); print('Activación inicial: solo se publicarán noticias nuevas desde ahora.'); return
     recover(state)
-    for a in select(arr,state,CFG['max_per_run']): send(a,state)
+    if args.campaign_now:
+        remaining=campaign_remaining(state)
+        if not remaining:
+            print('No hay carga extraordinaria pendiente.'); return
+        selected=select(arr,state,min(50,remaining))
+        print('Carga inmediata: noticias elegibles dentro del límite diario:',len(selected))
+        for i,a in enumerate(selected):
+            if i: time.sleep(25)
+            send(a,state)
+        campaign_remaining(state)
+    else:
+        for a in select(arr,state,CFG['max_per_run']): send(a,state)
 
 if __name__=='__main__': main()
