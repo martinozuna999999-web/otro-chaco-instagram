@@ -2479,9 +2479,11 @@
     "49a0fd9183c34621944839ae809def0a": {
       "slug": "fue-detenido-el-abogado-de-charata-que-habia-estafado-a-su-padre-49a0fd91",
       "container": "18037323524911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:51:07.530694+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18125960896742622",
+      "published_at": "2026-12-15T12:51:17.928230+00:00"
     }
   }
 }
