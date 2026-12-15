@@ -2272,9 +2272,11 @@
     "2296726f2c85492db032438e8b132df7": {
       "slug": "el-gobierno-confirma-la-designacion-del-subsecretario-de-culto-y-civilizacion-2296726f",
       "container": "18037277417911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T03:59:55.353676+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18093040661295003",
+      "published_at": "2026-12-15T03:59:59.919584+00:00"
     }
   }
 }
