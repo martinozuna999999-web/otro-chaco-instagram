@@ -2443,9 +2443,11 @@
     "199cfa32b1e4478ab1c50682598156b4": {
       "slug": "milo-j-y-su-primer-river-precios-y-venta-de-entradas-199cfa32",
       "container": "18037322558911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:48:23.126180+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18130676707927454",
+      "published_at": "2026-12-15T12:48:29.209437+00:00"
     }
   }
 }
