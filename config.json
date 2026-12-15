@@ -9,6 +9,7 @@
   "campaign": {
     "target": 50,
     "start_after": "2026-12-15T03:59:59.919584+00:00",
-    "max_per_24h": 50
+    "max_per_24h": 50,
+    "resume_request": "2026-12-15-morning"
   }
 }
