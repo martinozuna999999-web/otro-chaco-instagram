@@ -2407,9 +2407,11 @@
     "a4c927305bfc42059bb8a780ea1533fd": {
       "slug": "trambus-debut-con-fallas-reclamos-vecinales-y-criticas-a4c92730",
       "container": "18037321703911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:45:37.684214+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17942919786122492",
+      "published_at": "2026-12-15T12:45:42.981215+00:00"
     }
   }
 }
