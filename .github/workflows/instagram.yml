@@ -7,6 +7,9 @@ on:
         type: choice
         options: [verify, preview, publish]
         default: verify
+  push:
+    paths:
+      - config.json
   schedule:
     # Ventanas alternativas para reducir el impacto de ejecuciones omitidas.
     - cron: '11,26,41,56 * * * *'
@@ -17,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   instagram:
-    if: github.event_name == 'workflow_dispatch' || vars.IG_ENABLED == 'true'
+    if: github.event_name == 'workflow_dispatch' || (vars.IG_ENABLED == 'true' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[OC IG CARGA]')))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
