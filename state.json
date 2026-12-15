@@ -2344,9 +2344,11 @@
     "5d9ee1e1c0b4458c932e0feb707ccc87": {
       "slug": "el-smn-emitio-una-alerta-roja-por-tormentas-fuertes-en-misiones-y-corrientes-se-estim-5d9ee1e1",
       "container": "18037320476911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:40:50.212091+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18126286268702045",
+      "published_at": "2026-12-15T12:40:56.056849+00:00"
     }
   }
 }
