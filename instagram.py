@@ -128,10 +128,29 @@ def articles():
     data=r.json(); arr=data['articles']; assert isinstance(arr,list)
     return [a for a in arr if a.get('slug') and plain(a.get('title')) and a.get('status','published')=='published' and a['slug'] not in CFG['excluded_slugs'] and (not a.get('expiresAt') or a.get('permanent') is True or parse_date(a['expiresAt'])>now())]
 
+def campaign_remaining(state):
+    campaign=CFG.get('campaign') or {}
+    target=max(0,int(campaign.get('target',0)))
+    start=parse_date(campaign.get('start_after'))
+    if not target or start==datetime.min.replace(tzinfo=timezone.utc): return 0
+    completed=sum(p.get('status')=='published' and parse_date(p.get('published_at'))>start
+                  for p in state['posts'].values())
+    remaining=max(0,target-completed)
+    print('Carga extraordinaria:',min(completed,target),'/',target,'; pendientes:',remaining)
+    return remaining
+
 def select(arr,state,limit):
     start=max(parse_date(state.get('start_at')),now()-timedelta(hours=CFG['max_age_hours']))
     recent=sum(parse_date(p.get('published_at') or p.get('attempt_at'))>now()-timedelta(hours=24) for p in state['posts'].values())
-    return sorted([a for a in arr if ident(a) not in state['posts'] and parse_date(a.get('publishedAt'))>=start],key=lambda a:parse_date(a.get('publishedAt')))[:max(0,min(limit,CFG['max_per_24h']-recent))]
+    remaining=campaign_remaining(state)
+    daily=max(CFG['max_per_24h'],int(CFG['campaign'].get('max_per_24h',50))) if remaining else CFG['max_per_24h']
+    if remaining: limit=min(limit,remaining)
+    candidates=[a for a in arr if ident(a) not in state['posts'] and parse_date(a.get('publishedAt'))>=start]
+    def priority(a):
+        cat=plain(a.get('category')).lower()
+        local=any(k in cat for k in ('chaco','local','interior','provincial','resistencia','barranqueras'))
+        return (not local if remaining else False,parse_date(a.get('publishedAt')))
+    return sorted(candidates,key=priority)[:max(0,min(limit,daily-recent))]
 
 def git(*args): return subprocess.check_output(['git',*args],cwd=ROOT,text=True).strip()
 def persist(state,files=()):
