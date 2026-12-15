@@ -22,7 +22,7 @@ jobs:
   instagram:
     if: github.event_name == 'workflow_dispatch' || (vars.IG_ENABLED == 'true' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[OC IG CARGA]')))
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -72,7 +72,14 @@ jobs:
           IG_ENABLED: ${{ vars.IG_ENABLED }}
           IG_BRANCH: ${{ github.ref_name }}
           MODE: ${{ inputs.mode || 'publish' }}
-        run: python instagram.py "$MODE"
+          CAMPAIGN_NOW: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[OC IG CARGA]') }}
+        run: |
+          python -m py_compile instagram.py
+          if [ "$CAMPAIGN_NOW" = 'true' ]; then
+            python instagram.py publish --campaign-now
+          else
+            python instagram.py "$MODE"
+          fi
       - uses: actions/upload-artifact@v4
         if: inputs.mode == 'preview'
         with:
