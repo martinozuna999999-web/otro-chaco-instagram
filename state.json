@@ -2461,9 +2461,11 @@
     "5fbaff5678114d369c8a6ffc7cb042f3": {
       "slug": "cerretti-sueno-y-trabajo-dia-a-dia-para-regresar-a-una-categoria-nacional-5fbaff56",
       "container": "18037323032911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:49:45.297989+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18119024668848758",
+      "published_at": "2026-12-15T12:49:50.133329+00:00"
     }
   }
 }
