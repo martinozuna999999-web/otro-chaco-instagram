@@ -262,8 +262,7 @@ def main():
             print('No hay carga extraordinaria pendiente.'); return
         selected=select(arr,state,min(50,remaining))
         print('Carga inmediata: noticias elegibles dentro del límite diario:',len(selected))
-        for i,a in enumerate(selected):
-            if i: time.sleep(25)
+        for a in selected:
             send(a,state)
         campaign_remaining(state)
     else:
