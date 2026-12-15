@@ -2506,9 +2506,11 @@
     "ee24da53cc5a44e391521bcbbd611df6": {
       "slug": "volver-a-hacer-argentino-el-dinero-el-banco-central-entre-la-timba-financiera-y-la-pa-ee24da53",
       "container": "18037323941911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:53:18.977328+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18139386964592447",
+      "published_at": "2026-12-15T12:53:24.769202+00:00"
     }
   }
 }
