@@ -2326,9 +2326,11 @@
     "48c60511412b44e697989fe2dcf8013f": {
       "slug": "reino-unido-volvio-a-hacer-ejercicios-militares-frente-a-malvinas-con-un-buque-de-gue-48c60511",
       "container": "18037319975911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:39:26.619001+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18140769184659362",
+      "published_at": "2026-12-15T12:39:32.310098+00:00"
     }
   }
 }
