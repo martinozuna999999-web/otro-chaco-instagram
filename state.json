@@ -2434,9 +2434,11 @@
     "e377d490d2044b3dbe5fe47166818d77": {
       "slug": "vamos-a-morir-reivindicando-el-nombre-de-evo-e377d490",
       "container": "18037322399911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-15T12:47:40.688917+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18418549027092890",
+      "published_at": "2026-12-15T12:47:47.073288+00:00"
     }
   }
 }
