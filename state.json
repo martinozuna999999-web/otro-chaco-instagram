@@ -2578,9 +2578,11 @@
     "7e074ecfd3614d63ba1e27d576af4566": {
       "slug": "super-nino-en-argentina-en-vivo-el-gobierno-revelo-el-plan-de-contingencia-para-conte-7e074ecf",
       "container": "18037413590911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-16T07:08:30.555187+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18233621125331847",
+      "published_at": "2026-12-16T07:08:35.697002+00:00"
     }
   }
 }
