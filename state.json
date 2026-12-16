@@ -2650,9 +2650,11 @@
     "cdad37d6fd004f3c97df240727779ea9": {
       "slug": "chocaron-dos-aviones-en-nueva-york-tres-personas-resultaron-heridas-cdad37d6",
       "container": "18037486796911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-16T20:17:49.208510+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18116910329246024",
+      "published_at": "2026-12-16T20:17:54.662942+00:00"
     }
   }
 }
