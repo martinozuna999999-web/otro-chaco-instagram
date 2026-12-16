@@ -2533,9 +2533,11 @@
     "35aaf670216447e4b21ee79790893b81": {
       "slug": "docentes-universitarios-van-al-paro-este-jueves-en-contra-del-presupuesto-2027-35aaf670",
       "container": "18037383677911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-16T01:17:25.616158+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18121884901803232",
+      "published_at": "2026-12-16T01:17:31.584711+00:00"
     }
   }
 }
