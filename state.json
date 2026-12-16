@@ -2605,8 +2605,8 @@
     "2a61dd2492f44507abcae9d1e75aa1c7": {
       "slug": "la-inflacion-se-desacelero-al-1-5-en-noviembre-el-dato-mensual-mas-bajo-del-ano-2a61dd24",
       "container": "18037471934911732",
-      "status": "pending",
-      "attempt_at": "2026-12-16T17:17:24.699462+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-16T17:17:26.667430+00:00",
       "template": "photo"
     }
   }
