@@ -2596,9 +2596,11 @@
     "866ec1a6462940bc82d3753ac2d8a58e": {
       "slug": "autorizan-a-los-desarrolladores-inmobiliarios-a-construir-mas-metros-de-los-permitido-866ec1a6",
       "container": "18037447535911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-16T13:18:01.848388+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18114655885914329",
+      "published_at": "2026-12-16T13:18:11.445959+00:00"
     }
   }
 }
