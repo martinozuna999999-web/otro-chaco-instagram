@@ -2551,9 +2551,11 @@
     "7bb30da5ad3a471db8b738173017684b": {
       "slug": "con-milei-la-nafta-aumento-casi-el-doble-que-el-petroleo-internacional-7bb30da5",
       "container": "18037393829911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-16T03:17:28.122988+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18110633936322161",
+      "published_at": "2026-12-16T03:17:33.237263+00:00"
     }
   }
 }
