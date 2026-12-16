@@ -2632,9 +2632,11 @@
     "0edffdba47b342b7a3ce31dd6594c722": {
       "slug": "en-tres-anos-de-la-era-milei-la-inversion-en-obra-publica-quedo-en-su-nivel-mas-bajo--0edffdba",
       "container": "18037477760911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-16T18:16:26.495508+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18096338942229789",
+      "published_at": "2026-12-16T18:16:32.324857+00:00"
     }
   }
 }
