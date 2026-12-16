@@ -2641,9 +2641,11 @@
     "2cd1133c7bd24017b5d4a08d910e7216": {
       "slug": "la-pelicula-argentina-la-virgen-de-la-tosquera-fue-nominada-a-los-premios-goya-2027-2cd1133c",
       "container": "18037486763911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-16T20:17:32.766961+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18121115558278510",
+      "published_at": "2026-12-16T20:17:38.291327+00:00"
     }
   }
 }
