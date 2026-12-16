@@ -2623,9 +2623,11 @@
     "dd5f188be8c6462b94962eeeffaf67c5": {
       "slug": "milei-en-el-g20-no-vamos-a-regular-la-inteligencia-artificial-de-manera-preventiva-dd5f188b",
       "container": "18037477730911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-16T18:16:11.274827+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18136132771841186",
+      "published_at": "2026-12-16T18:16:16.906829+00:00"
     }
   }
 }
