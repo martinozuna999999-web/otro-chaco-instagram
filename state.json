@@ -2587,9 +2587,11 @@
     "a1d8cd2f589f4501a9333eca7d98d509": {
       "slug": "caputo-confirmo-que-el-swap-con-ee-uu-se-utilizara-ante-una-posible-turbulencia-cambi-a1d8cd2f",
       "container": "18037447502911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-16T13:17:45.133526+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18589527523073173",
+      "published_at": "2026-12-16T13:17:50.949740+00:00"
     }
   }
 }
