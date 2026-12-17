@@ -2731,9 +2731,11 @@
     "71d6d0b3374248baba19de44a5e96e74": {
       "slug": "super-nino-en-argentina-en-vivo-cuando-vuelven-las-tormentas-a-buenos-aires-y-como-es-71d6d0b3",
       "container": "18037595921911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T18:54:41.929915+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18097386131201169",
+      "published_at": "2026-12-17T18:54:47.490348+00:00"
     }
   }
 }
