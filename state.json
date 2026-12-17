@@ -2704,9 +2704,11 @@
     "a2269005d27d4d8da9524a43d8ba2258": {
       "slug": "entrevista-a-julio-barbaro-entre-la-memoria-de-peron-y-el-futuro-de-la-argentina-una--a2269005",
       "container": "18037529186911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T06:27:45.164479+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18167965432495963",
+      "published_at": "2026-12-17T06:27:51.156007+00:00"
     }
   }
 }
