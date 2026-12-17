@@ -2758,9 +2758,11 @@
     "a400441c59f84f8082aa0ea6233707b0": {
       "slug": "milei-volvio-a-publicar-un-video-hecho-con-ia-y-mostro-a-conocidos-periodistas-arroja-a400441c",
       "container": "18037612406911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T22:43:46.165476+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17972760198245281",
+      "published_at": "2026-12-17T22:43:51.174367+00:00"
     }
   }
 }
