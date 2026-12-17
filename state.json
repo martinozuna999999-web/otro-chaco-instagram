@@ -2659,9 +2659,11 @@
     "9e3d9d45bb104e10a8a3787e36234c26": {
       "slug": "capitanes-de-barrio-la-iniciativa-que-busca-dar-un-golpe-de-timon-9e3d9d45",
       "container": "18037501853911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T00:17:33.342588+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18000045921106174",
+      "published_at": "2026-12-17T00:17:38.571233+00:00"
     }
   }
 }
