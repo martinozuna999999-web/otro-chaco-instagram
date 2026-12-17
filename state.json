@@ -2686,8 +2686,8 @@
     "f311f57b5741435ab3b6fab4173c271c": {
       "slug": "subasta-de-bienes-publicos-f311f57b",
       "container": "18037503524911732",
-      "status": "pending",
-      "attempt_at": "2026-12-17T00:32:30.258700+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-17T00:32:31.993659+00:00",
       "template": "photo"
     }
   }
