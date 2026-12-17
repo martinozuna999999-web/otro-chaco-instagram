@@ -2668,9 +2668,11 @@
     "f0616c3488444562876e9b6879b25976": {
       "slug": "piazzolla-inedito-un-tesoro-a-la-luz-f0616c34",
       "container": "18037501877911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T00:17:47.804520+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18109775017994512",
+      "published_at": "2026-12-17T00:17:53.309102+00:00"
     }
   }
 }
