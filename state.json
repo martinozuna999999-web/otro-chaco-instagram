@@ -2713,9 +2713,11 @@
     "0d43535a72974d0fa1a69909a2126beb": {
       "slug": "pesatti-usara-la-estructura-del-frente-renovador-para-ser-candidato-a-gobernador-con--0d43535a",
       "container": "18037566122911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T13:41:19.795244+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18122090116806053",
+      "published_at": "2026-12-17T13:41:26.345312+00:00"
     }
   }
 }
