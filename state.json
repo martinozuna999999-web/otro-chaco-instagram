@@ -2740,9 +2740,11 @@
     "4046330424284cd8b98106b61b8a640a": {
       "slug": "la-china-suarez-anuncio-que-esta-embarazada-de-su-primer-hijo-con-mauro-icardi-40463304",
       "container": "18037595948911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-17T18:54:57.220479+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18192635974418893",
+      "published_at": "2026-12-17T18:55:02.486440+00:00"
     }
   }
 }
