@@ -2812,8 +2812,8 @@
     "29c071b090344d73bcf23fab03a60cc4": {
       "slug": "faustino-oro-29c071b0",
       "container": "18037710203911732",
-      "status": "pending",
-      "attempt_at": "2026-12-18T14:51:11.573222+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-18T14:51:13.131819+00:00",
       "template": "institutional"
     }
   }
