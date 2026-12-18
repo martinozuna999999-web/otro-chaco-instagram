@@ -2776,9 +2776,11 @@
     "64bff83ee058415682495436fb960a9b": {
       "slug": "sabino-vaca-narvaja-toda-la-subordiniacion-de-milei-no-consiguio-ni-una-bilateral-con-64bff83e",
       "container": "18037637240911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T02:02:56.502709+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17914358478320628",
+      "published_at": "2026-12-18T02:03:00.718648+00:00"
     }
   }
 }
