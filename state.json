@@ -2839,9 +2839,11 @@
     "b3019f5ab81941d78737c5ebae5bd559": {
       "slug": "caso-propofol-boveri-y-lanusse-deberan-donar-1-millon-y-realizar-tareas-comunitarias--b3019f5a",
       "container": "18037752815911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T23:29:30.346452+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18189752590421846",
+      "published_at": "2026-12-18T23:29:34.911611+00:00"
     }
   }
 }
