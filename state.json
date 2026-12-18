@@ -2785,9 +2785,11 @@
     "07eb9c709a6842d58e36c3d99730a5e8": {
       "slug": "guia-historica-para-ver-la-serie-gordon-07eb9c70",
       "container": "18037661927911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T07:57:42.717646+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18121323388817659",
+      "published_at": "2026-12-18T07:57:47.829649+00:00"
     }
   }
 }
