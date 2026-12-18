@@ -2821,9 +2821,11 @@
     "e55bd22133424a348bf24d25911d7bef": {
       "slug": "francisco-cumpliria-90-anos-cuales-fueron-sus-pecados-y-demonios-que-pensaba-de-la-mu-e55bd221",
       "container": "18037738100911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T19:38:15.949467+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18075617957496336",
+      "published_at": "2026-12-18T19:38:20.662499+00:00"
     }
   }
 }
