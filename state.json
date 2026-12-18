@@ -2803,9 +2803,11 @@
     "459628a106c147d1b4283b6986f06916": {
       "slug": "en-2027-vuelve-la-eleccion-del-menos-malo-459628a1",
       "container": "18037710170911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T14:50:57.976879+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18047726519842176",
+      "published_at": "2026-12-18T14:51:03.675631+00:00"
     }
   }
 }
