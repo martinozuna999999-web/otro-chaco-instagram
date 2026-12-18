@@ -2767,9 +2767,11 @@
     "b09fa0c82b7f44589b50ba9c31b48f50": {
       "slug": "se-fugaron-12-adolescentes-de-un-instituto-de-menores-en-pablo-nogues-ya-recapturaron-b09fa0c8",
       "container": "18037637219911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T02:02:40.553303+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18136171615750332",
+      "published_at": "2026-12-18T02:02:46.817068+00:00"
     }
   }
 }
