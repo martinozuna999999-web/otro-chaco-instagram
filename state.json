@@ -2830,9 +2830,11 @@
     "bc80edf8880342aeb380a43f6727996d": {
       "slug": "que-significa-que-le-quiten-la-tobillera-electronica-a-cristina-kirchner-y-que-cambia-bc80edf8",
       "container": "18037738118911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-18T19:38:30.576657+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17961067410321650",
+      "published_at": "2026-12-18T19:38:36.616505+00:00"
     }
   }
 }
