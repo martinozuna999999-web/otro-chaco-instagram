@@ -2875,9 +2875,11 @@
     "f769ee835cbf46b0a0837d97c7cb13b6": {
       "slug": "horoscopo-de-hoy-viernes-18-de-diciembre-las-predicciones-para-la-salud-el-amor-y-el--f769ee83",
       "container": "18037793231911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T08:26:17.507176+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17963531580013945",
+      "published_at": "2026-12-19T08:26:22.949689+00:00"
     }
   }
 }
