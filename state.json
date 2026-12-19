@@ -2902,9 +2902,11 @@
     "935ea38f446b4610ba6d85e24ee64f66": {
       "slug": "la-inflacion-en-2027-pondra-a-prueba-las-tres-anclas-del-gobierno-en-medio-de-las-nec-935ea38f",
       "container": "18037827782911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T14:31:13.768868+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18151138609584286",
+      "published_at": "2026-12-19T14:31:18.251447+00:00"
     }
   }
 }
