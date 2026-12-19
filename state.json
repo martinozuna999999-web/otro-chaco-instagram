@@ -2929,9 +2929,11 @@
     "c731164d2a3e4a3aa1fb8931e8b73175": {
       "slug": "tobillera-y-visitas-el-kirchnerismo-no-celebra-el-alivio-a-cristina-y-pone-sus-fichas-c731164d",
       "container": "18037866599911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T21:58:30.723631+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18048578333836383",
+      "published_at": "2026-12-19T21:58:36.141705+00:00"
     }
   }
 }
