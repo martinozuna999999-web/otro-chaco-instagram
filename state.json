@@ -2884,9 +2884,11 @@
     "6d19c0a52aab46df94f0d2b89b04a762": {
       "slug": "fuerte-suba-del-desempleo-llego-a-8-3-el-numero-mas-alto-desde-2021-y-hay-400-000-des-6d19c0a5",
       "container": "18037793255911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T08:26:33.294284+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18137201764762605",
+      "published_at": "2026-12-19T08:26:39.514466+00:00"
     }
   }
 }
