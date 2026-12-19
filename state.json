@@ -2857,9 +2857,11 @@
     "bd7b55bd189c4c07bd0c192e4f013144": {
       "slug": "madres-de-plaza-de-mayo-de-gualeguaychu-fueron-multadas-por-pintar-panuelos-en-homena-bd7b55bd",
       "container": "18037766843911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T02:31:07.676444+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17888682774523360",
+      "published_at": "2026-12-19T02:31:12.375858+00:00"
     }
   }
 }
