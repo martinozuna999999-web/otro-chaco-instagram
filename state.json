@@ -2893,9 +2893,11 @@
     "5c30b5c4741040ff9db47f7e484a7891": {
       "slug": "el-precio-que-paga-milei-por-su-fin-de-ano-feliz-5c30b5c4",
       "container": "18037827689911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T14:30:57.495274+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17923315167547749",
+      "published_at": "2026-12-19T14:31:03.033704+00:00"
     }
   }
 }
