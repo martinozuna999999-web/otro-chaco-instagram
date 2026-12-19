@@ -2920,9 +2920,11 @@
     "df416242911d41598406e38d8232f96d": {
       "slug": "periodistas-academicos-y-artistas-alertan-por-los-ataques-presidenciales-y-se-reunen--df416242",
       "container": "18037852043911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T18:43:43.644809+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18149119252610706",
+      "published_at": "2026-12-19T18:43:48.432554+00:00"
     }
   }
 }
