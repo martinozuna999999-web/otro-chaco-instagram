@@ -2938,9 +2938,11 @@
     "3107b9b6c85846fc88540038ef0bdbb3": {
       "slug": "river-va-por-nicolas-tagliafico-y-engrosaria-la-lista-de-campeones-de-la-seleccion-de-3107b9b6",
       "container": "18037866623911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-19T21:58:45.728547+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18089168162711880",
+      "published_at": "2026-12-19T21:58:52.167983+00:00"
     }
   }
 }
