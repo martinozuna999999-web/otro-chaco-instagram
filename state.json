@@ -3010,9 +3010,11 @@
     "797439e0581a40488f245e4b940a1e84": {
       "slug": "la-justicia-amplia-el-rastreo-financiero-sobre-beligoy-y-busca-esclarecer-una-transfe-797439e0",
       "container": "18037969796911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T17:07:02.519577+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17919078402579022",
+      "published_at": "2026-12-20T17:07:08.297099+00:00"
     }
   }
 }
