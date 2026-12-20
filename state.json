@@ -2992,9 +2992,11 @@
     "6d657c89fea543ecb288c8066baa8a21": {
       "slug": "mapa-de-las-paso-que-gobernadores-las-eliminan-y-cuales-aun-dudan-6d657c89",
       "container": "18037935182911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T11:54:40.263683+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17922824475515585",
+      "published_at": "2026-12-20T11:54:45.825173+00:00"
     }
   }
 }
