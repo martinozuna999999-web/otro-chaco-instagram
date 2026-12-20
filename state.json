@@ -2947,8 +2947,8 @@
     "a509308f6702467eb15feb5f13d7a33a": {
       "slug": "se-adelanto-la-campana-en-boca-a509308f",
       "container": "18037877543911732",
-      "status": "pending",
-      "attempt_at": "2026-12-20T00:40:04.270283+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-20T00:40:05.801427+00:00",
       "template": "photo"
     }
   }
