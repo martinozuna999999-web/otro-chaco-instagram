@@ -3019,9 +3019,11 @@
     "a8e74d9811a741638aaa3d978a595e71": {
       "slug": "joven-colombiano-viajaba-por-latinoamerica-pero-le-robaron-la-moto-en-la-plata-y-pide-a8e74d98",
       "container": "18037986017911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T20:33:15.328256+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18032708960930216",
+      "published_at": "2026-12-20T20:33:21.057068+00:00"
     }
   }
 }
