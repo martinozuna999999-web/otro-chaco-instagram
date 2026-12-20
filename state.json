@@ -3046,9 +3046,11 @@
     "ec79fc972f9d41afb72fb98d2bf7a3fd": {
       "slug": "argentina-propone-pero-no-dispone-ec79fc97",
       "container": "18037996253911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T23:48:18.713421+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17877342594641935",
+      "published_at": "2026-12-20T23:48:23.877191+00:00"
     }
   }
 }
