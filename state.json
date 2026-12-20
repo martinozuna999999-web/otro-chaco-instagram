@@ -2965,9 +2965,11 @@
     "77f6cddc5a854bd7bd9a137fc91fdedb": {
       "slug": "las-razones-del-paro-y-las-asambleas-77f6cddc",
       "container": "18037907375911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T06:00:35.478569+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18088672604739040",
+      "published_at": "2026-12-20T06:00:40.292965+00:00"
     }
   }
 }
