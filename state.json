@@ -2956,9 +2956,11 @@
     "94a752ff340448d38fe24ad4fdc6c8d2": {
       "slug": "a-4-anos-de-la-gloria-en-qatar-asi-estan-hoy-los-26-campeones-argentinos-94a752ff",
       "container": "18037877594911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T00:40:21.497033+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17959703205036473",
+      "published_at": "2026-12-20T00:40:26.346938+00:00"
     }
   }
 }
