@@ -3001,9 +3001,11 @@
     "b3d33b5a2d1341e4a57ac19198dd2d16": {
       "slug": "los-modelos-argentinos-top-de-los-90-se-reencontraron-y-mostraron-como-estan-hoy-buen-b3d33b5a",
       "container": "18037969766911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-20T17:06:46.877997+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18146176558621895",
+      "published_at": "2026-12-20T17:06:52.218684+00:00"
     }
   }
 }
