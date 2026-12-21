@@ -3055,9 +3055,11 @@
     "f9ba63f35eb84c06be50f3eae5614749": {
       "slug": "la-soberania-argentina-en-riesgo-el-senado-volvera-a-sesionar-por-presion-de-trump-f9ba63f3",
       "container": "18038021870911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-21T05:00:45.324354+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17963983509016332",
+      "published_at": "2026-12-21T05:00:51.100898+00:00"
     }
   }
 }
