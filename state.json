@@ -3073,9 +3073,11 @@
     "2ccd021e1cf5489788138a9c012014ad": {
       "slug": "desde-moreno-cada-fin-de-ano-repiten-el-mismo-deseo-que-las-abuelas-de-plaza-de-mayo--2ccd021e",
       "container": "18038053112911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-21T12:49:46.570500+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18101759480663214",
+      "published_at": "2026-12-21T12:49:51.635412+00:00"
     }
   }
 }
