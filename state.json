@@ -3136,9 +3136,11 @@
     "cc1a458741ce414c91282889ceb2ece8": {
       "slug": "fin-de-semana-273-operativos-y-375-motocicletas-secuestradas-cc1a4587",
       "container": "18038150303911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T09:59:51.963598+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18434589616152750",
+      "published_at": "2026-12-22T09:59:58.365385+00:00"
     }
   }
 }
