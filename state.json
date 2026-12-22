@@ -3172,9 +3172,11 @@
     "eb0dd497818e4b1bb4bdacd7a8c3a6a3": {
       "slug": "un-juez-cuestionado-por-favorecer-a-la-afa-se-aparto-de-otra-causa-contra-tapia-y-tov-eb0dd497",
       "container": "18038218046911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T22:21:27.416483+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18125541034752080",
+      "published_at": "2026-12-22T22:21:33.182698+00:00"
     }
   }
 }
