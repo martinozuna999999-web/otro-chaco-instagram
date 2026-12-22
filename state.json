@@ -3163,9 +3163,11 @@
     "c32e867c352a44dead62562aae9dc774": {
       "slug": "hay-alerta-naranja-y-amarilla-por-tormentas-fuertes-y-calor-extremo-para-este-martes--c32e867c",
       "container": "18038217995911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T22:21:10.671186+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18119605037162787",
+      "published_at": "2026-12-22T22:21:16.676918+00:00"
     }
   }
 }
