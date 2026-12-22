@@ -3127,9 +3127,11 @@
     "30ccbe60a71043aeaded79cd7f30eb19": {
       "slug": "navidad-y-solidaridad-olvidada-30ccbe60",
       "container": "18038150273911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-22T09:59:33.529256+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18103222103447703",
+      "published_at": "2026-12-22T09:59:40.019397+00:00"
     }
   }
 }
