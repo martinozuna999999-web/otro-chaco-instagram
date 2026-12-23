@@ -3226,9 +3226,11 @@
     "44ea2cb87f814c7db084b315cef2fe27": {
       "slug": "ravier-defendio-la-relacion-de-milei-con-ee-uu-luego-del-traspie-del-arti-y-justifico-44ea2cb8",
       "container": "18038311346911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T17:10:00.107852+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18121138259034398",
+      "published_at": "2026-12-23T17:10:05.081590+00:00"
     }
   }
 }
