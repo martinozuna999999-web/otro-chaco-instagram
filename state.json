@@ -3181,9 +3181,11 @@
     "ef2bca7845f442af955a25a8f8824a1a": {
       "slug": "la-justicia-rechazo-un-pedido-de-anses-para-volver-a-descontarle-el-20-de-la-pension--ef2bca78",
       "container": "18038239541911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T02:49:24.812576+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18079982939592087",
+      "published_at": "2026-12-23T02:49:29.805613+00:00"
     }
   }
 }
