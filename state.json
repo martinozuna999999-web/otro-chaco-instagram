@@ -3199,9 +3199,11 @@
     "9351bf84a5614113b5f7e0a702d8ebd6": {
       "slug": "el-muro-la-inflacion-y-un-diciembre-en-paz-las-siete-frases-mas-destacadas-del-discur-9351bf84",
       "container": "18038270702911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T09:46:13.374332+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17934159840181796",
+      "published_at": "2026-12-23T09:46:19.040414+00:00"
     }
   }
 }
