@@ -3217,9 +3217,11 @@
     "0d856074aee244e7aabde53c9f4beb9a": {
       "slug": "la-gracia-del-amor-es-abrazar-tambien-la-imperfeccion-del-otro-segun-el-psicoanalista-0d856074",
       "container": "18038311322911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-23T17:09:43.981392+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17960554629319905",
+      "published_at": "2026-12-23T17:09:49.184140+00:00"
     }
   }
 }
