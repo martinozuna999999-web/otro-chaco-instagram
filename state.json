@@ -3262,9 +3262,11 @@
     "1b044a50f20b47cea1668b9832c67953": {
       "slug": "es-un-paso-mas-para-que-pueda-descansar-en-paz-1b044a50",
       "container": "18038349821911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T02:27:16.350267+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18124619828065434",
+      "published_at": "2026-12-24T02:27:21.482335+00:00"
     }
   }
 }
