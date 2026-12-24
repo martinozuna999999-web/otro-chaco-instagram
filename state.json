@@ -3316,9 +3316,11 @@
     "04104edd54a64cb7b329a047e1dfc0a5": {
       "slug": "entrevista-a-milei-por-el-streamer-rosemblat-similitudes-y-diferencias-con-el-polemic-04104edd",
       "container": "18038512871911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T21:54:52.509796+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18122591702045109",
+      "published_at": "2026-12-24T21:54:58.243432+00:00"
     }
   }
 }
