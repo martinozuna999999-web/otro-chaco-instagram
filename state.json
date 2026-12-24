@@ -3253,9 +3253,11 @@
     "7528af3fa043464fa411f2cdf13703bc": {
       "slug": "a-25-anos-de-la-represion-de-2001-tres-policias-ofrecieron-disculpas-y-pagaran-una-re-7528af3f",
       "container": "18038349752911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T02:26:59.006147+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18073385264528545",
+      "published_at": "2026-12-24T02:27:04.889760+00:00"
     }
   }
 }
