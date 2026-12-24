@@ -3280,9 +3280,11 @@
     "16e7700a44914fa0b7c193e6757095e4": {
       "slug": "la-fragilidad-del-modelo-libertario-para-acumular-reservas-16e7700a",
       "container": "18038413331911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T09:13:37.976196+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18113485475246236",
+      "published_at": "2026-12-24T09:13:43.926925+00:00"
     }
   }
 }
