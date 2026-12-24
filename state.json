@@ -3307,9 +3307,11 @@
     "81fbb58fa4344759bf917eb1c0e4c70e": {
       "slug": "de-libra-a-lali-lo-que-dejo-la-entrevista-de-javier-milei-ante-pedro-rosemblat-y-un-a-81fbb58f",
       "container": "18038512583911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-24T21:54:34.534514+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17999666940107656",
+      "published_at": "2026-12-24T21:54:40.088094+00:00"
     }
   }
 }
