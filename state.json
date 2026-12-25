@@ -3343,9 +3343,11 @@
     "7ff8efee0ed54c91a0e6f1dffb73a7e9": {
       "slug": "renovar-oxigenar-javier-martinez-lanzo-su-candidatura-a-gobernador-7ff8efee",
       "container": "18038614097911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T09:25:18.218041+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18592314319076405",
+      "published_at": "2026-12-25T09:25:23.830072+00:00"
     }
   }
 }
