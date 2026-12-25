@@ -3325,9 +3325,11 @@
     "12eeff97b860434598d63db19f689dce": {
       "slug": "gabriel-rolon-y-la-monotonia-en-las-parejas-nos-acostumbramos-y-terminamos-transitand-12eeff97",
       "container": "18038550413911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T02:20:05.323387+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17927836479530343",
+      "published_at": "2026-12-25T02:20:11.537096+00:00"
     }
   }
 }
