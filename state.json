@@ -3379,9 +3379,11 @@
     "c2094c5dd30e4036b8328912a89cd4bb": {
       "slug": "la-agenda-de-la-tv-del-viernes-la-maraton-extra-large-de-lavecchia-y-toda-la-accion-d-c2094c5d",
       "container": "18038738909911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T21:54:20.218929+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18480458473190294",
+      "published_at": "2026-12-25T21:54:26.018068+00:00"
     }
   }
 }
