@@ -3352,9 +3352,11 @@
     "12a4c08a80734eeb93bb318993ec1c79": {
       "slug": "puerto-bermejo-una-nueva-motobomba-fue-adquirida-con-fondos-propios-para-enfrentar-la-12a4c08a",
       "container": "18038614130911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T09:25:34.430029+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18033661178924139",
+      "published_at": "2026-12-25T09:25:39.537488+00:00"
     }
   }
 }
