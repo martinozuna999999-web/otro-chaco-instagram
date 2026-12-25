@@ -3388,9 +3388,11 @@
     "ab94d3c344ad4638ae01a85b26123c51": {
       "slug": "el-mapa-regional-de-la-economia-de-milei-el-boom-exportador-convive-con-caidas-de-las-ab94d3c3",
       "container": "18038738933911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-25T21:54:36.672374+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18107635784440719",
+      "published_at": "2026-12-25T21:54:45.366896+00:00"
     }
   }
 }
