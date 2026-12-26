@@ -3406,9 +3406,11 @@
     "c297c6482a5446aeb45889843e75e118": {
       "slug": "la-navidad-de-milei-las-vacaciones-de-los-ministros-y-el-pedido-a-sus-funcionarios-c297c648",
       "container": "18038758304911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T02:10:12.080302+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18121550881852401",
+      "published_at": "2026-12-26T02:10:18.290567+00:00"
     }
   }
 }
