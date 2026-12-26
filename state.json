@@ -3415,8 +3415,8 @@
     "fd39889dce0240f7ab9f103fea103407": {
       "slug": "vecinos-pasaran-la-nochebuena-en-la-rotonda-de-la-ruta-16-para-recibir-ayuda-para-los-fd39889d",
       "container": "18038791175911732",
-      "status": "pending",
-      "attempt_at": "2026-12-26T08:57:37.350410+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-26T08:57:38.916599+00:00",
       "template": "institutional"
     }
   }
