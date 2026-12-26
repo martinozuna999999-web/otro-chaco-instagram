@@ -3478,9 +3478,11 @@
     "8f8f40ceacf64360a4662f5d825b3512": {
       "slug": "milei-aseguro-que-la-inflacion-se-acerca-a-su-final-y-prometio-el-ano-mas-importante--8f8f40ce",
       "container": "18038868827911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T23:30:33.459008+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17987699897908509",
+      "published_at": "2026-12-26T23:30:38.423327+00:00"
     }
   }
 }
