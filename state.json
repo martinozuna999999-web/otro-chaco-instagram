@@ -3397,9 +3397,11 @@
     "fcb73c9f026b4569bb666f4167c1d833": {
       "slug": "navidad-en-buenos-aires-mercados-descuentos-y-espectaculos-para-disfrutar-durante-las-fcb73c9f",
       "container": "18038758193911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T02:09:57.369975+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18016560024006259",
+      "published_at": "2026-12-26T02:10:02.859642+00:00"
     }
   }
 }
