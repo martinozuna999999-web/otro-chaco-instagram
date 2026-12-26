@@ -3451,9 +3451,11 @@
     "90d3cc3257514634a940f99c09744697": {
       "slug": "emiliano-grillo-el-profesionalismo-te-demanda-un-100-y-hoy-no-estoy-dispuesto-a-darlo-90d3cc32",
       "container": "18038855522911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-26T19:40:15.666517+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18139282912838546",
+      "published_at": "2026-12-26T19:40:21.033625+00:00"
     }
   }
 }
