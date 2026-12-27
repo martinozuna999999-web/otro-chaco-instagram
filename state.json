@@ -3514,9 +3514,11 @@
     "5ee623ac51b342eb95d4a60a49982c27": {
       "slug": "el-ultimo-clinamen-musica-escritura-y-poesia-en-ariel-gonzalez-losada-5ee623ac",
       "container": "18038920016911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-27T10:00:31.279839+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18007114206001415",
+      "published_at": "2026-12-27T10:00:36.572651+00:00"
     }
   }
 }
