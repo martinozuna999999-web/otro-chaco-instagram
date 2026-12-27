@@ -3487,9 +3487,11 @@
     "1243f650d59b41a1a8bc54d5f07a1ba3": {
       "slug": "el-tren-sarmiento-reanudo-el-servicio-tras-mas-de-cinco-horas-de-paro-por-la-muerte-d-1243f650",
       "container": "18038881700911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-27T02:46:10.511702+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18112704457979603",
+      "published_at": "2026-12-27T02:46:15.464891+00:00"
     }
   }
 }
