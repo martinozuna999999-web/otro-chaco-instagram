@@ -3496,9 +3496,11 @@
     "854f45ebf2ea4095bd544053eda2bd28": {
       "slug": "asi-es-harry-potter-y-la-piedra-filosofal-por-dentro-854f45eb",
       "container": "18038881730911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-27T02:46:25.854377+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18106842794550549",
+      "published_at": "2026-12-27T02:46:30.940190+00:00"
     }
   }
 }
