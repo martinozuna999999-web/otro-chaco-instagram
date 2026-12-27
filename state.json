@@ -3505,8 +3505,8 @@
     "1b17f4d780b44d56a1e069af27d0d356": {
       "slug": "el-tren-de-la-luna-amarilla-nuevo-libro-de-marcelo-rubio-publicado-en-espana-1b17f4d7",
       "container": "18038919989911732",
-      "status": "pending",
-      "attempt_at": "2026-12-27T10:00:13.055761+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-27T10:00:14.744947+00:00",
       "template": "photo"
     }
   }
