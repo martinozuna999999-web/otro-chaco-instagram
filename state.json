@@ -3523,9 +3523,11 @@
     "4c2b58daff394604a087b57d23184c21": {
       "slug": "el-universo-creo-nuestros-ojos-para-verse-rebeldia-amor-y-hasta-un-ruego-en-el-nuevo--4c2b58da",
       "container": "18038958278911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-27T16:53:05.868930+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18136836085692527",
+      "published_at": "2026-12-27T16:53:11.550176+00:00"
     }
   }
 }
