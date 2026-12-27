@@ -3550,9 +3550,11 @@
     "d7226b5025f3407b85abbf1148c378cf": {
       "slug": "pedro-rosemblat-hablo-tras-la-entrevista-no-nos-propusimos-resolver-lo-que-el-peronis-d7226b50",
       "container": "18038980703911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-27T21:21:01.045027+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18357059272283750",
+      "published_at": "2026-12-27T21:21:06.299396+00:00"
     }
   }
 }
