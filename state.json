@@ -3586,9 +3586,11 @@
     "e59ba6441b7043e196df5023bb2f1c03": {
       "slug": "caso-libra-los-damnificados-acuden-a-la-corte-suprema-para-que-no-se-cierre-la-causa--e59ba644",
       "container": "18039030620911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T08:45:58.705342+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "17896583361455814",
+      "published_at": "2026-12-28T08:46:05.444780+00:00"
     }
   }
 }
