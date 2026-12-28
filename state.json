@@ -3595,9 +3595,11 @@
     "d3cf79c1a8ae498ba82d1b060dac0a53": {
       "slug": "trump-dijo-que-estados-unidos-tiene-la-oportunidad-de-liberar-a-cuba-y-crece-el-recha-d3cf79c1",
       "container": "18039091802911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T19:55:55.634932+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18140177740751643",
+      "published_at": "2026-12-28T19:56:01.198924+00:00"
     }
   }
 }
