@@ -3604,9 +3604,11 @@
     "ffadce5a294d47a9a731b87bf09aad20": {
       "slug": "de-una-matanza-biblica-a-las-bromas-como-nacio-el-dia-de-los-santos-inocentes-ffadce5a",
       "container": "18039091847911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-28T19:56:11.843100+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18133059275514565",
+      "published_at": "2026-12-28T19:56:16.270592+00:00"
     }
   }
 }
