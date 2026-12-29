@@ -3649,9 +3649,11 @@
     "26c037f039c544f1a984f89b19f3c45e": {
       "slug": "cristina-kirchner-kicillof-y-bregman-la-oposicion-repudio-el-ataque-de-estados-unidos-26c037f0",
       "container": "18039197942911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-29T18:41:01.988494+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18085279439753555",
+      "published_at": "2026-12-29T18:41:07.166944+00:00"
     }
   }
 }
