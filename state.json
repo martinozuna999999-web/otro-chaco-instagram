@@ -3640,9 +3640,11 @@
     "5e2222fa3f5b4778ba8fe6257edbcd1f": {
       "slug": "cuba-el-nuevo-blanco-de-una-vieja-politica-de-guerra-5e2222fa",
       "container": "18039155213911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-29T10:42:36.092325+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18109722482171956",
+      "published_at": "2026-12-29T10:42:41.664708+00:00"
     }
   }
 }
