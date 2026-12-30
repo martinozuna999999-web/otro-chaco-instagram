@@ -3676,9 +3676,11 @@
     "3a986303ab014a05acfbc3c3517ee8d1": {
       "slug": "ataque-de-ee-uu-a-cuba-que-dijeron-los-gobiernos-de-putin-xi-jinping-lula-y-otros-lid-3a986303",
       "container": "18039217874911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T00:20:13.892762+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18083769851406817",
+      "published_at": "2026-12-30T00:20:19.024221+00:00"
     }
   }
 }
