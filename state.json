@@ -3694,9 +3694,11 @@
     "c200de7bce02401a93b4078bdc48e2ed": {
       "slug": "hackearon-a-ripio-como-detecto-el-ataque-con-inteligencia-artificial-y-que-paso-con-e-c200de7b",
       "container": "18039245993911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T07:05:27.900516+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18126459353081289",
+      "published_at": "2026-12-30T07:05:33.360821+00:00"
     }
   }
 }
