@@ -3685,9 +3685,11 @@
     "0a3768023db247219d89dcf957bf74ad": {
       "slug": "cuba-no-renuncia-a-su-derecho-a-defenderse-0a376802",
       "container": "18039245972911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-30T07:05:10.468354+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18124626236068596",
+      "published_at": "2026-12-30T07:05:17.005657+00:00"
     }
   }
 }
