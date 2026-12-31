@@ -3748,9 +3748,11 @@
     "05505361aafb4c02aa816027f1876f25": {
       "slug": "acceso-oeste-desde-el-1-de-enero-sera-obligatorio-el-uso-del-telepase-05505361",
       "container": "18039334703911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T01:53:04.705477+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18194885023418572",
+      "published_at": "2026-12-31T01:53:11.342473+00:00"
     }
   }
 }
