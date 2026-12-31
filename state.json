@@ -3757,9 +3757,11 @@
     "065265f94a5a49ce8d4850a5222d1255": {
       "slug": "daniel-allevato-la-resistencia-del-jopo-el-cuero-y-el-rock-and-roll-de-trinchera-065265f9",
       "container": "18039367499911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2026-12-31T09:10:31.693675+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18019257518765257",
+      "published_at": "2026-12-31T09:10:36.932479+00:00"
     }
   }
 }
