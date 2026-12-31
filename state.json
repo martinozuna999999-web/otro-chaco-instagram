@@ -3775,8 +3775,8 @@
     "2d4e1742ed8743c7adc36e0eca9c3c41": {
       "slug": "anses-cuando-cobro-el-calendario-de-pagos-completo-de-enero-2027-2d4e1742",
       "container": "18039433808911732",
-      "status": "pending",
-      "attempt_at": "2026-12-31T17:27:40.530169+00:00",
+      "status": "publishing",
+      "attempt_at": "2026-12-31T17:27:42.410391+00:00",
       "template": "photo"
     }
   }
