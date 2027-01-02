@@ -3892,9 +3892,11 @@
     "d105759859394bc7af36ec4d7f41f559": {
       "slug": "dos-nuevas-encuestas-en-provincia-traen-datos-clave-para-las-elecciones-de-este-ano-d1057598",
       "container": "18039696560911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T08:19:02.706251+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18109531415453150",
+      "published_at": "2027-01-02T08:19:09.273086+00:00"
     }
   }
 }
