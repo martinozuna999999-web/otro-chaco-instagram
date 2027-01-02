@@ -3883,9 +3883,11 @@
     "efb8a5ad5dc24de4a6c0caa98900a8be": {
       "slug": "el-plan-de-milei-para-ganar-en-primera-vuelta-los-acuerdos-de-karina-y-la-pelea-con-k-efb8a5ad",
       "container": "18039696533911732",
-      "status": "publishing",
+      "status": "published",
       "attempt_at": "2027-01-02T08:18:45.131256+00:00",
-      "template": "photo"
+      "template": "photo",
+      "media_id": "18139058983664778",
+      "published_at": "2027-01-02T08:18:51.696540+00:00"
     }
   }
 }
